@@ -1,0 +1,3 @@
+"CreatedDateTime","UserPrincipalName","AppDisplayName","ClientAppUsed","ConditionalAccessStatus","PolicyDisplayName","PolicyId","PolicyResult","GrantControls","SessionControls","StatusErrorCode","StatusFailureReason"
+"7/7/2026 4:32:33 PM","test.it01@contosolab.onmicrosoft.com","My Apps","Browser","notApplied","CA001 - Pilot Require MFA - Report Only","d571fab1-ef4b-fec6-22e5-525f2ff31bad","reportOnlySuccess","Mfa","","0","Other."
+"7/7/2026 4:31:07 PM","test.it01@contosolab.onmicrosoft.com","My Apps","Browser","notApplied","CA001 - Pilot Require MFA - Report Only","d571fab1-ef4b-fec6-22e5-525f2ff31bad","reportOnlyInterrupted","Mfa","","50055","The password is expired."

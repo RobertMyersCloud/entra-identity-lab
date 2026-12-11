@@ -1,0 +1,101 @@
+{
+  "servicePrincipalLockConfiguration": {
+    "credentialsWithUsageVerify": null,
+    "tokenEncryptionKeyId": null,
+    "allProperties": true,
+    "isEnabled": true,
+    "credentialsWithUsageSign": null,
+    "identifierUris": null
+  },
+  "isFallbackPublicClient": null,
+  "passwordCredentials": [],
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#applications/$entity",
+  "isDeviceOnlyAuthSupported": null,
+  "optionalClaims": null,
+  "keyCredentials": [],
+  "id": "13319827-592d-0bd6-ed5b-466e04f51b0c",
+  "appRoles": [
+    {
+      "description": "Allows assigned users and groups to access the Identity Lab Portal pilot application.",
+      "allowedMemberTypes": [
+        "User"
+      ],
+      "id": "2640ca11-82ed-37fb-26d3-35a7ba5a8ab3",
+      "displayName": "Identity Lab Portal User",
+      "isEnabled": true,
+      "value": "IdentityLabPortal.User",
+      "origin": "Application"
+    }
+  ],
+  "disabledByMicrosoftStatus": null,
+  "notes": null,
+  "createdByAppId": "83469827-6acc-281d-05d5-28394f52d8df",
+  "groupMembershipClaims": null,
+  "web": {
+    "implicitGrantSettings": {
+      "enableIdTokenIssuance": false,
+      "enableAccessTokenIssuance": false
+    },
+    "logoutUrl": null,
+    "redirectUriSettings": [
+      {
+        "index": null,
+        "uri": "https://localhost:8443/signin-oidc"
+      }
+    ],
+    "homePageUrl": null,
+    "redirectUris": [
+      "https://localhost:8443/signin-oidc"
+    ]
+  },
+  "signInAudience": "AzureADMyOrg",
+  "tokenEncryptionKeyId": null,
+  "info": {
+    "privacyStatementUrl": null,
+    "termsOfServiceUrl": null,
+    "logoUrl": null,
+    "supportUrl": null,
+    "marketingUrl": null
+  },
+  "description": null,
+  "uniqueName": null,
+  "createdDateTime": "2026-07-09T20:43:08.184934Z",
+  "appId": "e20ddd14-1751-5dbc-1b0c-a4fcd608a6b0",
+  "serviceManagementReference": null,
+  "applicationTemplateId": null,
+  "parentalControlSettings": {
+    "legalAgeGroupRule": "Allow",
+    "countriesBlockedForMinors": []
+  },
+  "deletedDateTime": null,
+  "tags": [],
+  "requiredResourceAccess": [],
+  "spa": {
+    "redirectUris": []
+  },
+  "api": {
+    "oauth2PermissionScopes": [],
+    "preAuthorizedApplications": [],
+    "requestedAccessTokenVersion": null,
+    "knownClientApplications": [],
+    "acceptMappedClaims": null
+  },
+  "certification": null,
+  "requestSignatureVerification": null,
+  "isDisabled": null,
+  "addIns": [],
+  "defaultRedirectUri": null,
+  "displayName": "EA001 - Identity Lab Portal",
+  "samlMetadataUrl": null,
+  "publicClient": {
+    "redirectUris": []
+  },
+  "verifiedPublisher": {
+    "addedDateTime": null,
+    "displayName": null,
+    "verifiedPublisherId": null
+  },
+  "identifierUris": [],
+  "publisherDomain": "contosolab.onmicrosoft.com",
+  "nativeAuthenticationApisEnabled": null
+}

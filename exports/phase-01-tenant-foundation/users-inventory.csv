@@ -1,0 +1,13 @@
+"DisplayName","UserPrincipalName","UserType","AccountEnabled","CreatedDateTime"
+"bg-admin-02","bg-admin-02@contosolab.onmicrosoft.com",,,
+"BG-Admin-01","BG-Admin@contosolab.onmicrosoft.com",,,
+"cloudlab02-contrib","cloudlab02-contrib@contosolab.onmicrosoft.com",,,
+"cloudlab02-reader","cloudlab02-reader@contosolab.onmicrosoft.com",,,
+"Fin-User-01","Fin-User-01@contosolab.onmicrosoft.com",,,
+"Finance-Delegated-Admin","Finance-Delegated-Admin@contosolab.onmicrosoft.com",,,
+"HR-User-01","HR-User-01@contosolab.onmicrosoft.com",,,
+"IT-User-01","IT-User-01@contosolab.onmicrosoft.com",,,
+"Lab Admin","lab.admin@contosolab.onmicrosoft.com",,,
+"Lab Owner","labowner_example.com#EXT#@contosolab.onmicrosoft.com",,,
+"Standard-User","Standard-User@contosolab.onmicrosoft.com",,,
+"Tenant-Admin","Tenant-Admin@contosolab.onmicrosoft.com",,,

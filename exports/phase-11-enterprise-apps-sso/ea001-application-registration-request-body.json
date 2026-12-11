@@ -1,0 +1,21 @@
+{
+  "web": {
+    "redirectUris": [
+      "https://localhost:8443/signin-oidc"
+    ]
+  },
+  "signInAudience": "AzureADMyOrg",
+  "displayName": "EA001 - Identity Lab Portal",
+  "appRoles": [
+    {
+      "description": "Allows assigned users and groups to access the Identity Lab Portal pilot application.",
+      "allowedMemberTypes": [
+        "User"
+      ],
+      "id": "2640ca11-82ed-37fb-26d3-35a7ba5a8ab3",
+      "displayName": "Identity Lab Portal User",
+      "isEnabled": true,
+      "value": "IdentityLabPortal.User"
+    }
+  ]
+}

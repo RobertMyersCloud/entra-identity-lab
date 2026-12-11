@@ -1,0 +1,2 @@
+"StartTimeUtc","SignInExportStatus","AuditExportStatus","SignInSummaryFile","AuditSummaryFile"
+"2026-06-09T22:27:14Z","Success","Success",".\exports\phase-13-identity-monitoring-reporting\signins-summary.csv",".\exports\phase-13-identity-monitoring-reporting\directory-audits-summary.csv"

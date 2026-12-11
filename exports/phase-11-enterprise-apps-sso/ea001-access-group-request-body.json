@@ -1,0 +1,7 @@
+{
+  "mailNickname": "grp-app-ea001-users",
+  "securityEnabled": true,
+  "description": "Pilot group assigned to EA001 - Identity Lab Portal.",
+  "mailEnabled": false,
+  "displayName": "GRP-App-EA001-Users"
+}

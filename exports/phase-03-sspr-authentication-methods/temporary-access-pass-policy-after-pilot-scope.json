@@ -1,0 +1,20 @@
+{
+  "includeTargets": [
+    {
+      "isRegistrationRequired": false,
+      "targetType": "group",
+      "id": "b6206bdf-259d-e182-4a88-94430676cbf1"
+    }
+  ],
+  "defaultLifetimeInMinutes": 60,
+  "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('TemporaryAccessPass')/microsoft.graph.temporaryAccessPassAuthenticationMethodConfiguration/includeTargets",
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#authenticationMethodConfigurations/$entity",
+  "minimumLifetimeInMinutes": 60,
+  "state": "enabled",
+  "isUsableOnce": false,
+  "excludeTargets": [],
+  "defaultLength": 8,
+  "maximumLifetimeInMinutes": 480,
+  "@odata.type": "#microsoft.graph.temporaryAccessPassAuthenticationMethodConfiguration",
+  "id": "TemporaryAccessPass"
+}

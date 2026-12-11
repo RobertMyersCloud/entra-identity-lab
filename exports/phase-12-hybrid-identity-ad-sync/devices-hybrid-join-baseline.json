@@ -1,0 +1,17 @@
+{
+  "value": [
+    {
+      "profileType": "RegisteredDevice",
+      "deviceId": "ad4d8e5c-7b93-2f61-fd9c-e6395b730751",
+      "operatingSystem": "Windows",
+      "displayName": "DESKTOP-LAB01",
+      "id": "794db99c-b1ef-a4df-9a13-e705bc6d753d",
+      "isManaged": true,
+      "isCompliant": true,
+      "createdDateTime": "2026-07-07T22:43:11Z",
+      "onPremisesSyncEnabled": null,
+      "trustType": "Workplace"
+    }
+  ],
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#devices(id,displayName,deviceId,operatingSystem,trustType,profileType,isManaged,isCompliant,onPremisesSyncEnabled,createdDateTime)"
+}

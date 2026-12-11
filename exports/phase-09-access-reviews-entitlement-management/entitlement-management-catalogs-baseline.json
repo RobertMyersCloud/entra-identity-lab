@@ -1,0 +1,17 @@
+{
+  "value": [
+    {
+      "serviceManagementReference": null,
+      "displayName": "General",
+      "id": "b2197e3f-c2ea-4e64-2e5f-b194453df003",
+      "isExternallyVisible": true,
+      "uniqueName": null,
+      "modifiedDateTime": "2026-07-09T18:12:17.543Z",
+      "description": "Built-in catalog.",
+      "state": "published",
+      "catalogType": "serviceDefault",
+      "createdDateTime": "2026-07-09T18:12:17.543Z"
+    }
+  ],
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identityGovernance/entitlementManagement/catalogs"
+}

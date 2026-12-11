@@ -1,0 +1,12 @@
+{
+  "value": [
+    {
+      "target": {
+        "groupId": "1f6a77b1-1d83-6dc9-d817-173fc3132fc1",
+        "@odata.type": "#microsoft.graph.groupAssignmentTarget"
+      },
+      "id": "4220f546-bb23-f235-fc93-c83cbd6c034b_1f6a77b1-1d83-6dc9-d817-173fc3132fc1"
+    }
+  ],
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#deviceManagement/deviceCompliancePolicies('4220f546-bb23-f235-fc93-c83cbd6c034b')/assignments"
+}

@@ -1,0 +1,5 @@
+"UserPrincipalName","DisplayName","AccountEnabled","MethodId","MethodType"
+"lab.admin@contosolab.onmicrosoft.com","Lab Admin","True","2bc8c5e1-c4be-a8a2-0a02-61075cb973d8","#microsoft.graph.passwordAuthenticationMethod"
+"lab.admin@contosolab.onmicrosoft.com","Lab Admin","True","c656e8e5-19fb-b628-3b7d-49983de407dc","#microsoft.graph.microsoftAuthenticatorAuthenticationMethod"
+"BG-Admin@contosolab.onmicrosoft.com","BG-Admin-01","True","2bc8c5e1-c4be-a8a2-0a02-61075cb973d8","#microsoft.graph.passwordAuthenticationMethod"
+"bg-admin-02@contosolab.onmicrosoft.com","bg-admin-02","True","2bc8c5e1-c4be-a8a2-0a02-61075cb973d8","#microsoft.graph.passwordAuthenticationMethod"

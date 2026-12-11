@@ -1,0 +1,87 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identityGovernance/accessReviews/definitions",
+  "@odata.count": 1,
+  "value": [
+    {
+      "descriptionForReviewers": "Review whether the pilot contractor still needs access. This lab review does not auto-remove access.",
+      "status": "NotStarted",
+      "descriptionForAdmins": "Phase 09 lab review of pilot contractor access. No auto-apply. No access removal.",
+      "createdBy": {
+        "userPrincipalName": "lab.admin@contosolab.onmicrosoft.com",
+        "displayName": "Lab Admin",
+        "type": null,
+        "id": "98d5b47e-aa06-f4c4-c197-14444e0198d5"
+      },
+      "instanceEnumerationScope": {
+        "queryRoot": null,
+        "queryType": "MicrosoftGraph",
+        "query": "/v1.0/groups/663f2639-758c-a515-3070-2d228d154a56",
+        "@odata.type": "#microsoft.graph.accessReviewQueryScope"
+      },
+      "reviewers": [
+        {
+          "queryRoot": null,
+          "queryType": "MicrosoftGraph",
+          "query": "/v1.0/users/98d5b47e-aa06-f4c4-c197-14444e0198d5"
+        }
+      ],
+      "fallbackReviewers": [],
+      "lastModifiedDateTime": "2026-07-09T18:19:00.8783478Z",
+      "instances@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identityGovernance/accessReviews/definitions('99c1e9d9-6490-8285-60e9-6623e78228fd')/instances",
+      "scope": {
+        "queryRoot": null,
+        "queryType": "MicrosoftGraph",
+        "query": "/v1.0/groups/663f2639-758c-a515-3070-2d228d154a56/transitiveMembers/microsoft.graph.user",
+        "@odata.type": "#microsoft.graph.accessReviewQueryScope"
+      },
+      "stageSettings": [],
+      "additionalNotificationRecipients": [],
+      "createdDateTime": "2026-07-09T18:19:00.8783478Z",
+      "displayName": "AR001 - Pilot Contractor Access Review - No Auto Apply",
+      "id": "99c1e9d9-6490-8285-60e9-6623e78228fd",
+      "instances": [],
+      "settings": {
+        "recurrence": {
+          "pattern": {
+            "interval": 1,
+            "index": "first",
+            "firstDayOfWeek": "sunday",
+            "type": "weekly",
+            "dayOfMonth": 0,
+            "month": 0,
+            "daysOfWeek": []
+          },
+          "range": {
+            "endDate": "2026-07-17",
+            "recurrenceTimeZone": null,
+            "type": "numbered",
+            "numberOfOccurrences": 1,
+            "startDate": "2026-07-10"
+          }
+        },
+        "recommendationLookBackDuration": null,
+        "decisionHistoriesForReviewersEnabled": false,
+        "instanceDurationInDays": 3,
+        "applyActions": [
+          {
+            "@odata.type": "#microsoft.graph.removeAccessApplyAction"
+          }
+        ],
+        "autoApplyDecisionsEnabled": false,
+        "defaultDecisionEnabled": false,
+        "recommendationsEnabled": true,
+        "defaultDecision": "None",
+        "justificationRequiredOnApproval": true,
+        "mailNotificationsEnabled": true,
+        "reminderNotificationsEnabled": false,
+        "recommendationInsightSettings": [
+          {
+            "recommendationLookBackDuration": "P30D",
+            "signInScope": "tenant",
+            "@odata.type": "#microsoft.graph.userLastSignInRecommendationInsightSetting"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies",
+  "value": [
+    {
+      "sessionControls": null,
+      "createdDateTime": "2026-07-07T16:24:24.2764239Z",
+      "modifiedDateTime": "2026-07-07T16:27:11.0788703Z",
+      "id": "d571fab1-ef4b-fec6-22e5-525f2ff31bad",
+      "templateId": null,
+      "grantControls": {
+        "customAuthenticationFactors": [],
+        "termsOfUse": [],
+        "operator": "OR",
+        "authenticationStrength@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies('d571fab1-ef4b-fec6-22e5-525f2ff31bad')/grantControls/authenticationStrength/$entity",
+        "authenticationStrength": null,
+        "builtInControls": [
+          "mfa"
+        ]
+      },
+      "state": "enabledForReportingButNotEnforced",
+      "deletedDateTime": null,
+      "conditions": {
+        "servicePrincipalRiskLevels": [],
+        "insiderRiskLevels": null,
+        "authenticationFlows": null,
+        "users": {
+          "includeUsers": [],
+          "includeGroups": [
+            "8dbf7b99-4170-15ff-6500-fd92ebf76c53"
+          ],
+          "includeRoles": [],
+          "excludeGuestsOrExternalUsers": null,
+          "excludeUsers": [],
+          "excludeRoles": [],
+          "excludeGroups": [
+            "5dfd31c1-ff3d-76c4-ee29-e1a322bda060"
+          ],
+          "includeGuestsOrExternalUsers": null
+        },
+        "signInRiskLevels": [],
+        "clientApplications": null,
+        "platforms": null,
+        "clientAppTypes": [
+          "browser",
+          "mobileAppsAndDesktopClients"
+        ],
+        "devices": null,
+        "applications": {
+          "includeApplications": [
+            "All"
+          ],
+          "includeUserActions": [],
+          "includeAuthenticationContextClassReferences": [],
+          "excludeApplications": [],
+          "applicationFilter": null
+        },
+        "locations": null,
+        "userRiskLevels": []
+      },
+      "displayName": "CA001 - Pilot Require MFA - Report Only"
+    },
+    {
+      "sessionControls": null,
+      "createdDateTime": "2026-07-07T16:52:52.9159738Z",
+      "modifiedDateTime": null,
+      "id": "49171d26-88c4-9083-859e-22a9e6fcffc4",
+      "templateId": null,
+      "grantControls": {
+        "customAuthenticationFactors": [],
+        "termsOfUse": [],
+        "operator": "OR",
+        "authenticationStrength@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies('49171d26-88c4-9083-859e-22a9e6fcffc4')/grantControls/authenticationStrength/$entity",
+        "authenticationStrength": null,
+        "builtInControls": [
+          "block"
+        ]
+      },
+      "state": "enabledForReportingButNotEnforced",
+      "deletedDateTime": null,
+      "conditions": {
+        "servicePrincipalRiskLevels": [],
+        "insiderRiskLevels": null,
+        "authenticationFlows": null,
+        "users": {
+          "includeUsers": [],
+          "includeGroups": [
+            "8dbf7b99-4170-15ff-6500-fd92ebf76c53"
+          ],
+          "includeRoles": [],
+          "excludeGuestsOrExternalUsers": null,
+          "excludeUsers": [],
+          "excludeRoles": [],
+          "excludeGroups": [
+            "5dfd31c1-ff3d-76c4-ee29-e1a322bda060"
+          ],
+          "includeGuestsOrExternalUsers": null
+        },
+        "signInRiskLevels": [],
+        "clientApplications": null,
+        "platforms": null,
+        "clientAppTypes": [
+          "exchangeActiveSync",
+          "other"
+        ],
+        "devices": null,
+        "applications": {
+          "includeApplications": [
+            "All"
+          ],
+          "includeUserActions": [],
+          "includeAuthenticationContextClassReferences": [],
+          "excludeApplications": [],
+          "applicationFilter": null
+        },
+        "locations": null,
+        "userRiskLevels": []
+      },
+      "displayName": "CA002 - Pilot Block Legacy Authentication - Report Only"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+"DisplayName","Id","Status","CreatedDateTime","AutoApplyDecisionsEnabled","DefaultDecisionEnabled","DefaultDecision","ScopeType"
+"AR001 - Pilot Contractor Access Review - No Auto Apply","99c1e9d9-6490-8285-60e9-6623e78228fd","NotStarted","7/9/2026 6:19:00 PM","False","False","None","#microsoft.graph.accessReviewQueryScope"

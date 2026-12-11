@@ -1,0 +1,20 @@
+{
+  "value": [
+    {
+      "onPremisesSyncEnabled": null,
+      "id": "38b0ca2c-833b-11ed-26e1-84d6c56b4684",
+      "onPremisesLastSyncDateTime": null,
+      "displayName": "Default Directory",
+      "verifiedDomains": [
+        {
+          "isInitial": true,
+          "capabilities": "Email, OfficeCommunicationsOnline",
+          "type": "Managed",
+          "isDefault": true,
+          "name": "contosolab.onmicrosoft.com"
+        }
+      ]
+    }
+  ],
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#organization(id,displayName,verifiedDomains,onPremisesSyncEnabled,onPremisesLastSyncDateTime)"
+}

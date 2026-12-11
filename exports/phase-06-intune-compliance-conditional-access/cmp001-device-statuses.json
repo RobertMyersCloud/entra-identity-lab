@@ -1,0 +1,16 @@
+{
+  "@odata.count": 1,
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#deviceManagement/deviceCompliancePolicies('4220f546-bb23-f235-fc93-c83cbd6c034b')/deviceStatuses",
+  "value": [
+    {
+      "id": "2ffad2ae-553b-1d28-1cd1-830cf87c4051_4220f546-bb23-f235-fc93-c83cbd6c034b_c1db8f57-4e83-cb7d-f84e-acee964eb7d5",
+      "deviceDisplayName": "DESKTOP-LAB01",
+      "userName": "test.hr01@contosolab.onmicrosoft.com",
+      "complianceGracePeriodExpirationDateTime": "2026-07-08T13:42:25.7482Z",
+      "lastReportedDateTime": "2026-07-08T13:45:38.6321461Z",
+      "deviceModel": null,
+      "status": "error",
+      "userPrincipalName": "test.hr01@contosolab.onmicrosoft.com"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+"ExportStatus","TotalUsers","AdminUsers","MfaRegisteredUsers","MfaCapableUsers","SsprRegisteredUsers","SsprCapableUsers","PasswordlessCapableUsers","DashboardFile"
+"Success","3","0","3","3","3","2","1",".\exports\phase-13-identity-monitoring-reporting\auth-registration-dashboard-summary.csv"

@@ -1,0 +1,10 @@
+{
+  "isHidden": true,
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identityGovernance/entitlementManagement/accessPackages/$entity",
+  "createdDateTime": "2026-07-09T18:24:06.6479649Z",
+  "modifiedDateTime": "2026-07-09T18:24:06.6479649Z",
+  "displayName": "AP001 - Contractor Access Package - Hidden Pilot",
+  "uniqueName": null,
+  "id": "1fc3d032-379b-7ac1-b754-13bbd64c4541",
+  "description": "Phase 09 hidden pilot access package shell for contractor access governance. No resources, policies, or assignments added during creation."
+}

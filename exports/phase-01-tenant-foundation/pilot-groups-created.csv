@@ -1,0 +1,6 @@
+"DisplayName","Id","MailEnabled","SecurityEnabled","CreatedDateTime"
+"GRP-CA-Pilot-Users","8dbf7b99-4170-15ff-6500-fd92ebf76c53","False","True","7/6/2026 4:33:24 PM"
+"GRP-CA-Exclude-BreakGlass","5dfd31c1-ff3d-76c4-ee29-e1a322bda060","False","True","7/6/2026 4:33:24 PM"
+"GRP-Intune-Pilot-Devices","1f6a77b1-1d83-6dc9-d817-173fc3132fc1","False","True","7/6/2026 4:33:25 PM"
+"GRP-PIM-Pilot-Admins","1fa8fd99-f17c-d060-91a5-229bbe396b57","False","True","7/6/2026 4:33:25 PM"
+"GRP-AccessReview-Pilot","663f2639-758c-a515-3070-2d228d154a56","False","True","7/6/2026 4:33:25 PM"

@@ -1,0 +1,2 @@
+"DisplayName","Id","State","IncludeGroupName","IncludeGroupId","ExcludeGroupName","ExcludeGroupId","GrantControl","ClientAppTypes","IncludeApps"
+"CA001 - Pilot Require MFA - Report Only","d571fab1-ef4b-fec6-22e5-525f2ff31bad","enabledForReportingButNotEnforced","GRP-CA-Pilot-Users","8dbf7b99-4170-15ff-6500-fd92ebf76c53","GRP-CA-Exclude-BreakGlass","5dfd31c1-ff3d-76c4-ee29-e1a322bda060","mfa","browser; mobileAppsAndDesktopClients","All"

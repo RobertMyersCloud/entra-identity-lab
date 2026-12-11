@@ -1,0 +1,36 @@
+{
+  "startDateTime": "2026-07-09T17:34:07.333Z",
+  "id": "t2trXXHeI0a0r5Y4CjUlCVFpRG7C2JnyWtecrVG0tSs-1-e",
+  "memberType": "Direct",
+  "roleDefinition": {
+    "id": "5d6b6bb7-de71-4623-b4af-96380a352509",
+    "isBuiltIn": true,
+    "resourceScopes": [],
+    "version": null,
+    "templateId": "5d6b6bb7-de71-4623-b4af-96380a352509",
+    "displayName": "Security Reader",
+    "rolePermissions": [],
+    "isEnabled": true,
+    "description": ""
+  },
+  "principalId": "6e446951-d8c2-f299-5ad7-9cad51b4b52b",
+  "directoryScopeId": "/",
+  "principal": {
+    "surname": "Reader01",
+    "mobilePhone": null,
+    "id": "6e446951-d8c2-f299-5ad7-9cad51b4b52b",
+    "userPrincipalName": "security.reader01@contosolab.onmicrosoft.com",
+    "@odata.type": "#microsoft.graph.user",
+    "jobTitle": "Security Reader Candidate",
+    "businessPhones": [],
+    "givenName": "Security",
+    "mail": "security.reader01@contosolab.onmicrosoft.com",
+    "officeLocation": null,
+    "displayName": "Security Reader 01",
+    "preferredLanguage": null
+  },
+  "appScopeId": null,
+  "roleDefinitionId": "5d6b6bb7-de71-4623-b4af-96380a352509",
+  "roleEligibilityScheduleId": "71bf2e30-7dfb-9fb8-00d9-c3b02044b3e7",
+  "endDateTime": "2027-07-09T17:29:10Z"
+}

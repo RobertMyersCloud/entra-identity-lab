@@ -1,0 +1,253 @@
+{
+  "registrationEnforcement": {
+    "authenticationMethodsRegistrationCampaign": {
+      "snoozeDurationInDays": 1,
+      "excludeTargets": [],
+      "includeTargets": [
+        {
+          "targetedAuthenticationMethod": "microsoftAuthenticator",
+          "id": "all_users",
+          "targetType": "group"
+        }
+      ],
+      "state": "default"
+    }
+  },
+  "policyVersion": "2.0",
+  "lastModifiedDateTime": "2025-12-31T13:52:35.7836118Z",
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#authenticationMethodsPolicy",
+  "displayName": "Authentication Methods Policy",
+  "policyMigrationState": null,
+  "id": "authenticationMethodsPolicy",
+  "authenticationMethodConfigurations": [
+    {
+      "includeTargets": [
+        {
+          "isRegistrationRequired": false,
+          "id": "all_users",
+          "targetType": "group",
+          "allowedPasskeyProfiles": [
+            "00000000-0000-0000-0000-000000000001"
+          ]
+        }
+      ],
+      "isSelfServiceRegistrationAllowed": true,
+      "state": "disabled",
+      "keyRestrictions": {
+        "isEnforced": false,
+        "aaGuids": [],
+        "enforcementType": "block"
+      },
+      "isAttestationEnforced": false,
+      "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('Fido2')/microsoft.graph.fido2AuthenticationMethodConfiguration/includeTargets",
+      "passkeyProfiles": [
+        {
+          "attestationEnforcement": "disabled",
+          "passkeyTypes": "deviceBound,synced",
+          "name": "Default passkey profile",
+          "id": "00000000-0000-0000-0000-000000000001",
+          "keyRestrictions": {
+            "isEnforced": false,
+            "aaGuids": [],
+            "enforcementType": "block"
+          }
+        }
+      ],
+      "excludeTargets": [],
+      "id": "Fido2",
+      "defaultPasskeyProfile": "00000000-0000-0000-0000-000000000001",
+      "@odata.type": "#microsoft.graph.fido2AuthenticationMethodConfiguration"
+    },
+    {
+      "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('MicrosoftAuthenticator')/microsoft.graph.microsoftAuthenticatorAuthenticationMethodConfiguration/includeTargets",
+      "state": "enabled",
+      "includeTargets": [
+        {
+          "authenticationMode": "any",
+          "isRegistrationRequired": false,
+          "id": "all_users",
+          "targetType": "group"
+        }
+      ],
+      "excludeTargets": [],
+      "id": "MicrosoftAuthenticator",
+      "featureSettings": {
+        "displayLocationInformationRequiredState": {
+          "state": "default",
+          "excludeTarget": {
+            "targetType": "group",
+            "id": "00000000-0000-0000-0000-000000000000"
+          },
+          "includeTarget": {
+            "targetType": "group",
+            "id": "all_users"
+          }
+        },
+        "displayAppInformationRequiredState": {
+          "state": "default",
+          "excludeTarget": {
+            "targetType": "group",
+            "id": "00000000-0000-0000-0000-000000000000"
+          },
+          "includeTarget": {
+            "targetType": "group",
+            "id": "all_users"
+          }
+        }
+      },
+      "isSoftwareOathEnabled": true,
+      "@odata.type": "#microsoft.graph.microsoftAuthenticatorAuthenticationMethodConfiguration"
+    },
+    {
+      "id": "Sms",
+      "state": "disabled",
+      "@odata.type": "#microsoft.graph.smsAuthenticationMethodConfiguration",
+      "includeTargets": [
+        {
+          "isRegistrationRequired": false,
+          "id": "all_users",
+          "targetType": "group",
+          "isUsableForSignIn": false
+        }
+      ],
+      "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('Sms')/microsoft.graph.smsAuthenticationMethodConfiguration/includeTargets",
+      "excludeTargets": []
+    },
+    {
+      "includeTargets": [
+        {
+          "isRegistrationRequired": false,
+          "id": "all_users",
+          "targetType": "group"
+        }
+      ],
+      "maximumLifetimeInMinutes": 480,
+      "state": "enabled",
+      "minimumLifetimeInMinutes": 60,
+      "defaultLifetimeInMinutes": 60,
+      "isUsableOnce": false,
+      "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('TemporaryAccessPass')/microsoft.graph.temporaryAccessPassAuthenticationMethodConfiguration/includeTargets",
+      "excludeTargets": [],
+      "defaultLength": 8,
+      "id": "TemporaryAccessPass",
+      "@odata.type": "#microsoft.graph.temporaryAccessPassAuthenticationMethodConfiguration"
+    },
+    {
+      "id": "SoftwareOath",
+      "state": "enabled",
+      "@odata.type": "#microsoft.graph.softwareOathAuthenticationMethodConfiguration",
+      "includeTargets": [
+        {
+          "isRegistrationRequired": false,
+          "id": "all_users",
+          "targetType": "group"
+        }
+      ],
+      "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('SoftwareOath')/microsoft.graph.softwareOathAuthenticationMethodConfiguration/includeTargets",
+      "excludeTargets": []
+    },
+    {
+      "id": "Voice",
+      "state": "disabled",
+      "includeTargets": [
+        {
+          "isRegistrationRequired": false,
+          "id": "all_users",
+          "targetType": "group"
+        }
+      ],
+      "@odata.type": "#microsoft.graph.voiceAuthenticationMethodConfiguration",
+      "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('Voice')/microsoft.graph.voiceAuthenticationMethodConfiguration/includeTargets",
+      "isOfficePhoneAllowed": false,
+      "excludeTargets": []
+    },
+    {
+      "id": "Email",
+      "state": "enabled",
+      "@odata.type": "#microsoft.graph.emailAuthenticationMethodConfiguration",
+      "includeTargets": [
+        {
+          "isRegistrationRequired": false,
+          "id": "all_users",
+          "targetType": "group"
+        }
+      ],
+      "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('Email')/microsoft.graph.emailAuthenticationMethodConfiguration/includeTargets",
+      "excludeTargets": [],
+      "allowExternalIdToUseEmailOtp": "default"
+    },
+    {
+      "includeTargets": [
+        {
+          "isRegistrationRequired": false,
+          "id": "all_users",
+          "targetType": "group"
+        }
+      ],
+      "crlValidationConfiguration": {
+        "exemptedCertificateAuthoritiesSubjectKeyIdentifiers": [],
+        "state": "disabled"
+      },
+      "state": "disabled",
+      "authenticationModeConfiguration": {
+        "x509CertificateAuthenticationDefaultMode": "x509CertificateSingleFactor",
+        "rules": [],
+        "x509CertificateDefaultRequiredAffinityLevel": "low"
+      },
+      "issuerHintsConfiguration": {
+        "state": "disabled"
+      },
+      "certificateAuthorityScopes": [],
+      "excludeTargets": [],
+      "id": "X509Certificate",
+      "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('X509Certificate')/microsoft.graph.x509CertificateAuthenticationMethodConfiguration/includeTargets",
+      "@odata.type": "#microsoft.graph.x509CertificateAuthenticationMethodConfiguration",
+      "certificateUserBindings": [
+        {
+          "userProperty": "userPrincipalName",
+          "priority": 1,
+          "x509CertificateField": "PrincipalName",
+          "trustAffinityLevel": "low"
+        },
+        {
+          "userProperty": "userPrincipalName",
+          "priority": 2,
+          "x509CertificateField": "RFC822Name",
+          "trustAffinityLevel": "low"
+        },
+        {
+          "userProperty": "certificateUserIds",
+          "priority": 3,
+          "x509CertificateField": "SubjectKeyIdentifier",
+          "trustAffinityLevel": "high"
+        }
+      ]
+    },
+    {
+      "id": "VerifiableCredentials",
+      "state": "disabled",
+      "@odata.type": "#microsoft.graph.verifiableCredentialsAuthenticationMethodConfiguration",
+      "includeTargets": [],
+      "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('VerifiableCredentials')/microsoft.graph.verifiableCredentialsAuthenticationMethodConfiguration/includeTargets",
+      "excludeTargets": []
+    },
+    {
+      "pinLength": 8,
+      "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('QRCodePin')/microsoft.graph.qrCodePinAuthenticationMethodConfiguration/includeTargets",
+      "state": "disabled",
+      "excludeTargets": [],
+      "id": "QRCodePin",
+      "includeTargets": [
+        {
+          "isRegistrationRequired": false,
+          "id": "all_users",
+          "targetType": "group"
+        }
+      ],
+      "@odata.type": "#microsoft.graph.qrCodePinAuthenticationMethodConfiguration",
+      "standardQRCodeLifetimeInDays": 365
+    }
+  ],
+  "description": "The tenant-wide policy that controls which authentication methods are allowed in the tenant, authentication method registration requirements, and self-service password reset settings",
+  "authenticationMethodConfigurations@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations"
+}

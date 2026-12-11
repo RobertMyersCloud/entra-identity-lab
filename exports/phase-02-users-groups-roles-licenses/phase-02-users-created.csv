@@ -1,0 +1,8 @@
+"DisplayName","UserPrincipalName","Department","JobTitle","AccountEnabled","UsageLocation","CreatedDateTime","Id"
+"Test Finance 01","test.finance01@contosolab.onmicrosoft.com","Finance","Finance Analyst","True","US","7/6/2026 5:37:58 PM","b7cc3d3f-1ea9-a32c-956f-afef11b94339"
+"Test HR 01","test.hr01@contosolab.onmicrosoft.com","Human Resources","HR Specialist","True","US","7/6/2026 5:37:59 PM","80fb6248-385f-067d-7488-f4cece1070ba"
+"Test IT 01","test.it01@contosolab.onmicrosoft.com","Information Technology","IT Support Analyst","True","US","7/6/2026 5:37:59 PM","7216f8f6-4870-3420-d9f3-fdb3d4558a40"
+"Test SupplyChain 01","test.supplychain01@contosolab.onmicrosoft.com","Supply Chain","Supply Chain Analyst","True","US","7/6/2026 5:38:00 PM","177b0e96-9e2b-ad53-3ecc-5fba136877ea"
+"Contractor Vendor 01","contractor.vendor01@contosolab.onmicrosoft.com","External","Vendor Contractor","True","US","7/6/2026 5:38:00 PM","a67bc3f5-2884-d7a2-a2fe-6bfc4557dc6a"
+"Helpdesk Admin 01","helpdesk.admin01@contosolab.onmicrosoft.com","Information Technology","Helpdesk Administrator Candidate","True","US","7/6/2026 5:38:01 PM","1b61b7b7-dc9f-546a-db02-0712a23892ea"
+"Security Reader 01","security.reader01@contosolab.onmicrosoft.com","Information Technology","Security Reader Candidate","True","US","7/6/2026 5:38:02 PM","6e446951-d8c2-f299-5ad7-9cad51b4b52b"

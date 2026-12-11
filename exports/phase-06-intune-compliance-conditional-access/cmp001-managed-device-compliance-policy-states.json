@@ -1,0 +1,23 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#deviceManagement/managedDevices('c1db8f57-4e83-cb7d-f84e-acee964eb7d5')/deviceCompliancePolicyStates",
+  "value": [
+    {
+      "version": 1,
+      "state": "error",
+      "settingStates": [],
+      "platformType": "windows10AndLater",
+      "id": "4220f546-bb23-f235-fc93-c83cbd6c034b",
+      "displayName": "CMP001 - Windows Pilot Compliance - Password Required",
+      "settingCount": 7
+    },
+    {
+      "version": 1,
+      "state": "compliant",
+      "settingStates": [],
+      "platformType": "all",
+      "id": "79add70a-5c5b-cd5e-76d0-ff7fe10cff69",
+      "displayName": "Default Device Compliance Policy",
+      "settingCount": 3
+    }
+  ]
+}

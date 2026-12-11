@@ -1,0 +1,179 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies",
+  "value": [
+    {
+      "displayName": "CA001 - Pilot Require MFA - Report Only",
+      "grantControls": {
+        "operator": "OR",
+        "termsOfUse": [],
+        "authenticationStrength@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies('d571fab1-ef4b-fec6-22e5-525f2ff31bad')/grantControls/authenticationStrength/$entity",
+        "customAuthenticationFactors": [],
+        "builtInControls": [
+          "mfa"
+        ],
+        "authenticationStrength": null
+      },
+      "templateId": null,
+      "sessionControls": null,
+      "deletedDateTime": null,
+      "createdDateTime": "2026-07-07T16:24:24.2764239Z",
+      "modifiedDateTime": "2026-07-07T16:27:11.0788703Z",
+      "state": "enabledForReportingButNotEnforced",
+      "id": "d571fab1-ef4b-fec6-22e5-525f2ff31bad",
+      "conditions": {
+        "servicePrincipalRiskLevels": [],
+        "platforms": null,
+        "signInRiskLevels": [],
+        "users": {
+          "includeUsers": [],
+          "excludeUsers": [],
+          "includeGroups": [
+            "8dbf7b99-4170-15ff-6500-fd92ebf76c53"
+          ],
+          "includeRoles": [],
+          "excludeGroups": [
+            "5dfd31c1-ff3d-76c4-ee29-e1a322bda060"
+          ],
+          "includeGuestsOrExternalUsers": null,
+          "excludeGuestsOrExternalUsers": null,
+          "excludeRoles": []
+        },
+        "insiderRiskLevels": null,
+        "authenticationFlows": null,
+        "clientAppTypes": [
+          "browser",
+          "mobileAppsAndDesktopClients"
+        ],
+        "applications": {
+          "includeAuthenticationContextClassReferences": [],
+          "includeUserActions": [],
+          "includeApplications": [
+            "All"
+          ],
+          "excludeApplications": [],
+          "applicationFilter": null
+        },
+        "clientApplications": null,
+        "locations": null,
+        "userRiskLevels": [],
+        "devices": null
+      }
+    },
+    {
+      "displayName": "CA002 - Pilot Block Legacy Authentication - Report Only",
+      "grantControls": {
+        "operator": "OR",
+        "termsOfUse": [],
+        "authenticationStrength@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies('49171d26-88c4-9083-859e-22a9e6fcffc4')/grantControls/authenticationStrength/$entity",
+        "customAuthenticationFactors": [],
+        "builtInControls": [
+          "block"
+        ],
+        "authenticationStrength": null
+      },
+      "templateId": null,
+      "sessionControls": null,
+      "deletedDateTime": null,
+      "createdDateTime": "2026-07-07T16:52:52.9159738Z",
+      "modifiedDateTime": null,
+      "state": "enabledForReportingButNotEnforced",
+      "id": "49171d26-88c4-9083-859e-22a9e6fcffc4",
+      "conditions": {
+        "servicePrincipalRiskLevels": [],
+        "platforms": null,
+        "signInRiskLevels": [],
+        "users": {
+          "includeUsers": [],
+          "excludeUsers": [],
+          "includeGroups": [
+            "8dbf7b99-4170-15ff-6500-fd92ebf76c53"
+          ],
+          "includeRoles": [],
+          "excludeGroups": [
+            "5dfd31c1-ff3d-76c4-ee29-e1a322bda060"
+          ],
+          "includeGuestsOrExternalUsers": null,
+          "excludeGuestsOrExternalUsers": null,
+          "excludeRoles": []
+        },
+        "insiderRiskLevels": null,
+        "authenticationFlows": null,
+        "clientAppTypes": [
+          "exchangeActiveSync",
+          "other"
+        ],
+        "applications": {
+          "includeAuthenticationContextClassReferences": [],
+          "includeUserActions": [],
+          "includeApplications": [
+            "All"
+          ],
+          "excludeApplications": [],
+          "applicationFilter": null
+        },
+        "clientApplications": null,
+        "locations": null,
+        "userRiskLevels": [],
+        "devices": null
+      }
+    },
+    {
+      "displayName": "CA003 - Admin Pilot Require MFA - Report Only",
+      "grantControls": {
+        "operator": "OR",
+        "termsOfUse": [],
+        "authenticationStrength@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies('e32d3051-fa5a-cbfa-2859-c91664f1530b')/grantControls/authenticationStrength/$entity",
+        "customAuthenticationFactors": [],
+        "builtInControls": [
+          "mfa"
+        ],
+        "authenticationStrength": null
+      },
+      "templateId": null,
+      "sessionControls": null,
+      "deletedDateTime": null,
+      "createdDateTime": "2026-07-07T19:37:06.5705216Z",
+      "modifiedDateTime": null,
+      "state": "enabledForReportingButNotEnforced",
+      "id": "e32d3051-fa5a-cbfa-2859-c91664f1530b",
+      "conditions": {
+        "servicePrincipalRiskLevels": [],
+        "platforms": null,
+        "signInRiskLevels": [],
+        "users": {
+          "includeUsers": [],
+          "excludeUsers": [],
+          "includeGroups": [
+            "1fa8fd99-f17c-d060-91a5-229bbe396b57"
+          ],
+          "includeRoles": [],
+          "excludeGroups": [
+            "5dfd31c1-ff3d-76c4-ee29-e1a322bda060"
+          ],
+          "includeGuestsOrExternalUsers": null,
+          "excludeGuestsOrExternalUsers": null,
+          "excludeRoles": []
+        },
+        "insiderRiskLevels": null,
+        "authenticationFlows": null,
+        "clientAppTypes": [
+          "browser",
+          "mobileAppsAndDesktopClients"
+        ],
+        "applications": {
+          "includeAuthenticationContextClassReferences": [],
+          "includeUserActions": [],
+          "includeApplications": [
+            "All"
+          ],
+          "excludeApplications": [],
+          "applicationFilter": null
+        },
+        "clientApplications": null,
+        "locations": null,
+        "userRiskLevels": [],
+        "devices": null
+      }
+    }
+  ]
+}

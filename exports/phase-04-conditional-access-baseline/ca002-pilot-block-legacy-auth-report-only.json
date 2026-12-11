@@ -1,0 +1,58 @@
+{
+  "grantControls": {
+    "termsOfUse": [],
+    "customAuthenticationFactors": [],
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies('49171d26-88c4-9083-859e-22a9e6fcffc4')/grantControls/authenticationStrength/$entity",
+    "builtInControls": [
+      "block"
+    ],
+    "authenticationStrength": null,
+    "operator": "OR"
+  },
+  "deletedDateTime": null,
+  "templateId": null,
+  "createdDateTime": "2026-07-07T16:52:52.9159738Z",
+  "state": "enabledForReportingButNotEnforced",
+  "displayName": "CA002 - Pilot Block Legacy Authentication - Report Only",
+  "sessionControls": null,
+  "conditions": {
+    "platforms": null,
+    "insiderRiskLevels": null,
+    "locations": null,
+    "userRiskLevels": [],
+    "clientAppTypes": [
+      "exchangeActiveSync",
+      "other"
+    ],
+    "servicePrincipalRiskLevels": [],
+    "authenticationFlows": null,
+    "devices": null,
+    "users": {
+      "excludeGuestsOrExternalUsers": null,
+      "includeRoles": [],
+      "includeUsers": [],
+      "excludeGroups": [
+        "5dfd31c1-ff3d-76c4-ee29-e1a322bda060"
+      ],
+      "includeGuestsOrExternalUsers": null,
+      "excludeUsers": [],
+      "excludeRoles": [],
+      "includeGroups": [
+        "8dbf7b99-4170-15ff-6500-fd92ebf76c53"
+      ]
+    },
+    "signInRiskLevels": [],
+    "clientApplications": null,
+    "applications": {
+      "includeAuthenticationContextClassReferences": [],
+      "includeUserActions": [],
+      "applicationFilter": null,
+      "excludeApplications": [],
+      "includeApplications": [
+        "All"
+      ]
+    }
+  },
+  "modifiedDateTime": null,
+  "id": "49171d26-88c4-9083-859e-22a9e6fcffc4"
+}

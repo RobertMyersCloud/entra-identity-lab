@@ -1,0 +1,8 @@
+"PolicyName","Setting","InstanceDisplayName","State","ErrorCode","ErrorDescription","UserPrincipalName"
+"CMP001 - Windows Pilot Compliance - Password Required","Windows10CompliancePolicy.PasswordMinimumCharacterSetCount","","error","-2016281112","Remediation failed","test.hr01@contosolab.onmicrosoft.com"
+"CMP001 - Windows Pilot Compliance - Password Required","Windows10CompliancePolicy.PasswordExpirationDays","","compliant","0","No error code","test.hr01@contosolab.onmicrosoft.com"
+"CMP001 - Windows Pilot Compliance - Password Required","Windows10CompliancePolicy.PasswordPreviousPasswordBlockCount","","compliant","0","No error code","test.hr01@contosolab.onmicrosoft.com"
+"CMP001 - Windows Pilot Compliance - Password Required","Windows10CompliancePolicy.PasswordMinimumLength","","compliant","0","No error code","test.hr01@contosolab.onmicrosoft.com"
+"CMP001 - Windows Pilot Compliance - Password Required","Windows10CompliancePolicy.PasswordMinutesOfInactivityBeforeLock","","compliant","0","No error code","test.hr01@contosolab.onmicrosoft.com"
+"CMP001 - Windows Pilot Compliance - Password Required","Windows10CompliancePolicy.PasswordRequiredToUnlockFromIdle","","notApplicable","0","No error code","test.hr01@contosolab.onmicrosoft.com"
+"CMP001 - Windows Pilot Compliance - Password Required","Windows10CompliancePolicy.PasswordRequired","","compliant","0","No error code","test.hr01@contosolab.onmicrosoft.com"

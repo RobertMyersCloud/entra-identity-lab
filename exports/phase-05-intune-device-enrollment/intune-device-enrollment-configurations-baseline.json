@@ -1,0 +1,98 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#deviceManagement/deviceEnrollmentConfigurations",
+  "value": [
+    {
+      "version": 0,
+      "createdDateTime": "0001-01-01T00:00:00Z",
+      "limit": 5,
+      "displayName": "All users and all devices",
+      "priority": 0,
+      "description": "This is the default Device Limit Restriction applied with the lowest priority to all users regardless of group membership.",
+      "id": "2ffad2ae-553b-1d28-1cd1-830cf87c4051_DefaultLimit",
+      "lastModifiedDateTime": "2026-07-06T17:58:05Z",
+      "@odata.type": "#microsoft.graph.deviceEnrollmentLimitConfiguration"
+    },
+    {
+      "description": "This is the default Device Type Restriction applied with the lowest priority to all users regardless of group membership.",
+      "macOSRestriction": {
+        "osMinimumVersion": null,
+        "osMaximumVersion": null,
+        "personalDeviceEnrollmentBlocked": false,
+        "platformBlocked": false
+      },
+      "version": 0,
+      "windowsMobileRestriction": {
+        "osMinimumVersion": "",
+        "osMaximumVersion": "",
+        "personalDeviceEnrollmentBlocked": false,
+        "platformBlocked": true
+      },
+      "@odata.type": "#microsoft.graph.deviceEnrollmentPlatformRestrictionsConfiguration",
+      "iosRestriction": {
+        "osMinimumVersion": "",
+        "osMaximumVersion": "",
+        "personalDeviceEnrollmentBlocked": false,
+        "platformBlocked": false
+      },
+      "windowsRestriction": {
+        "osMinimumVersion": "",
+        "osMaximumVersion": "",
+        "personalDeviceEnrollmentBlocked": false,
+        "platformBlocked": false
+      },
+      "lastModifiedDateTime": "2026-07-06T17:58:05Z",
+      "id": "2ffad2ae-553b-1d28-1cd1-830cf87c4051_DefaultPlatformRestrictions",
+      "displayName": "All users and all devices",
+      "createdDateTime": "0001-01-01T00:00:00Z",
+      "androidRestriction": {
+        "osMinimumVersion": "",
+        "osMaximumVersion": "",
+        "personalDeviceEnrollmentBlocked": false,
+        "platformBlocked": false
+      },
+      "priority": 0
+    },
+    {
+      "pinSpecialCharactersUsage": "disallowed",
+      "version": 0,
+      "priority": 0,
+      "description": "This is the default Windows Hello for Business configuration applied with the lowest priority to all users regardless of group membership.",
+      "lastModifiedDateTime": "2026-07-06T17:58:05Z",
+      "securityDeviceRequired": false,
+      "pinLowercaseCharactersUsage": "disallowed",
+      "pinUppercaseCharactersUsage": "disallowed",
+      "unlockWithBiometricsEnabled": true,
+      "remotePassportEnabled": true,
+      "id": "2ffad2ae-553b-1d28-1cd1-830cf87c4051_DefaultWindowsHelloForBusiness",
+      "state": "notConfigured",
+      "pinMaximumLength": 127,
+      "displayName": "All users and all devices",
+      "enhancedBiometricsState": "notConfigured",
+      "@odata.type": "#microsoft.graph.deviceEnrollmentWindowsHelloForBusinessConfiguration",
+      "createdDateTime": "0001-01-01T00:00:00Z",
+      "pinMinimumLength": 6,
+      "pinExpirationInDays": 0,
+      "pinPreviousBlockCount": 0
+    },
+    {
+      "version": 0,
+      "allowNonBlockingAppInstallation": false,
+      "createdDateTime": "0001-01-01T00:00:00Z",
+      "displayName": "All users and all devices",
+      "priority": 0,
+      "description": "This is the default enrollment status screen configuration applied with the lowest priority to all users and all devices regardless of group membership.",
+      "id": "2ffad2ae-553b-1d28-1cd1-830cf87c4051_DefaultWindows10EnrollmentCompletionPageConfiguration",
+      "lastModifiedDateTime": "2026-07-06T17:58:05Z",
+      "@odata.type": "#microsoft.graph.windows10EnrollmentCompletionPageConfiguration"
+    },
+    {
+      "lastModifiedDateTime": "2026-07-06T17:58:05Z",
+      "id": "2ffad2ae-553b-1d28-1cd1-830cf87c4051_WindowsRestore",
+      "createdDateTime": "0001-01-01T00:00:00Z",
+      "displayName": "All users and all devices",
+      "description": "This is the default Windows Restore configuration applied with the lowest priority to all users and all devices regardless of group membership.",
+      "version": 0,
+      "priority": 0
+    }
+  ]
+}

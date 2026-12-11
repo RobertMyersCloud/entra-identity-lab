@@ -1,0 +1,2 @@
+"DisplayName","Id","State","IncludeGroupName","IncludeGroupId","ExcludeGroupName","ExcludeGroupId","GrantControl","ClientAppTypes","IncludeApps"
+"CA002 - Pilot Block Legacy Authentication - Report Only","49171d26-88c4-9083-859e-22a9e6fcffc4","enabledForReportingButNotEnforced","GRP-CA-Pilot-Users","8dbf7b99-4170-15ff-6500-fd92ebf76c53","GRP-CA-Exclude-BreakGlass","5dfd31c1-ff3d-76c4-ee29-e1a322bda060","block","exchangeActiveSync; other","All"

@@ -1,0 +1,5 @@
+"GroupName","DisplayName","UserPrincipalName","AccountEnabled","UsageLocation"
+"GRP-SSPR-Pilot-Users","Test Finance 01","test.finance01@contosolab.onmicrosoft.com","True","US"
+"GRP-SSPR-Pilot-Users","Test HR 01","test.hr01@contosolab.onmicrosoft.com","True","US"
+"GRP-SSPR-Pilot-Users","Test IT 01","test.it01@contosolab.onmicrosoft.com","True","US"
+"GRP-SSPR-Pilot-Users","Test SupplyChain 01","test.supplychain01@contosolab.onmicrosoft.com","True","US"

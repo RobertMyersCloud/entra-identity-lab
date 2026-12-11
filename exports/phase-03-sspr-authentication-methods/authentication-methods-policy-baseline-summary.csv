@@ -1,0 +1,4 @@
+"PolicyArea","Id","DisplayName","Description","LastModifiedDateTime"
+"Authentication Methods Policy","authenticationMethodsPolicy","Authentication Methods Policy","The tenant-wide policy that controls which authentication methods are allowed in the tenant, authentication method registration requirements, and self-service password reset settings","12/31/2025 1:52:35 PM"
+"Microsoft Authenticator","MicrosoftAuthenticator",,,
+"Temporary Access Pass","TemporaryAccessPass",,,

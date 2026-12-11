@@ -1,0 +1,41 @@
+{
+  "includeTargets": [
+    {
+      "authenticationMode": "any",
+      "isRegistrationRequired": false,
+      "id": "all_users",
+      "targetType": "group"
+    }
+  ],
+  "state": "enabled",
+  "featureSettings": {
+    "displayLocationInformationRequiredState": {
+      "state": "default",
+      "excludeTarget": {
+        "targetType": "group",
+        "id": "00000000-0000-0000-0000-000000000000"
+      },
+      "includeTarget": {
+        "targetType": "group",
+        "id": "all_users"
+      }
+    },
+    "displayAppInformationRequiredState": {
+      "state": "default",
+      "excludeTarget": {
+        "targetType": "group",
+        "id": "00000000-0000-0000-0000-000000000000"
+      },
+      "includeTarget": {
+        "targetType": "group",
+        "id": "all_users"
+      }
+    }
+  },
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#authenticationMethodConfigurations/$entity",
+  "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('MicrosoftAuthenticator')/microsoft.graph.microsoftAuthenticatorAuthenticationMethodConfiguration/includeTargets",
+  "excludeTargets": [],
+  "id": "MicrosoftAuthenticator",
+  "isSoftwareOathEnabled": true,
+  "@odata.type": "#microsoft.graph.microsoftAuthenticatorAuthenticationMethodConfiguration"
+}

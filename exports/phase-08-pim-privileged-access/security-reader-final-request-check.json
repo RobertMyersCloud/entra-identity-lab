@@ -1,0 +1,62 @@
+{
+  "createdBy": {
+    "application": null,
+    "user": {
+      "displayName": null,
+      "id": "98d5b47e-aa06-f4c4-c197-14444e0198d5"
+    },
+    "device": null
+  },
+  "customData": null,
+  "principalId": "6e446951-d8c2-f299-5ad7-9cad51b4b52b",
+  "targetScheduleId": "71bf2e30-7dfb-9fb8-00d9-c3b02044b3e7",
+  "roleDefinition": {
+    "id": "5d6b6bb7-de71-4623-b4af-96380a352509",
+    "isBuiltIn": true,
+    "resourceScopes": [],
+    "version": null,
+    "templateId": "5d6b6bb7-de71-4623-b4af-96380a352509",
+    "displayName": "Security Reader",
+    "rolePermissions": [],
+    "isEnabled": true,
+    "description": ""
+  },
+  "action": "adminAssign",
+  "status": "Provisioned",
+  "isValidationOnly": false,
+  "directoryScopeId": "/",
+  "createdDateTime": "2026-07-09T17:29:13.24Z",
+  "ticketInfo": {
+    "ticketSystem": null,
+    "ticketNumber": null
+  },
+  "principal": {
+    "surname": "Reader01",
+    "mobilePhone": null,
+    "id": "6e446951-d8c2-f299-5ad7-9cad51b4b52b",
+    "userPrincipalName": "security.reader01@contosolab.onmicrosoft.com",
+    "@odata.type": "#microsoft.graph.user",
+    "jobTitle": "Security Reader Candidate",
+    "businessPhones": [],
+    "givenName": "Security",
+    "mail": "security.reader01@contosolab.onmicrosoft.com",
+    "officeLocation": null,
+    "displayName": "Security Reader 01",
+    "preferredLanguage": null
+  },
+  "approvalId": null,
+  "completedDateTime": "2026-07-09T17:34:05.987Z",
+  "scheduleInfo": {
+    "recurrence": null,
+    "expiration": {
+      "type": "afterDateTime",
+      "duration": null,
+      "endDateTime": "2027-07-09T17:29:10Z"
+    },
+    "startDateTime": "2026-07-09T17:34:05.9880564Z"
+  },
+  "id": "71bf2e30-7dfb-9fb8-00d9-c3b02044b3e7",
+  "roleDefinitionId": "5d6b6bb7-de71-4623-b4af-96380a352509",
+  "justification": "Phase 08 lab validation - assign Security Reader as eligible access for PIM proof pack",
+  "appScopeId": null
+}

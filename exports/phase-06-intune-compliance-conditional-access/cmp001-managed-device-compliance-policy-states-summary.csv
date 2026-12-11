@@ -1,0 +1,3 @@
+"DeviceName","PolicyName","PolicyStateId","State","PlatformType","SettingCount","Version"
+"DESKTOP-LAB01","CMP001 - Windows Pilot Compliance - Password Required","4220f546-bb23-f235-fc93-c83cbd6c034b","error","windows10AndLater","7","1"
+"DESKTOP-LAB01","Default Device Compliance Policy","79add70a-5c5b-cd5e-76d0-ff7fe10cff69","compliant","all","3","1"

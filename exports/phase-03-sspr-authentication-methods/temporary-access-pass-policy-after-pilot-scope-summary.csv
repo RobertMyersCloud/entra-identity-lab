@@ -1,0 +1,2 @@
+"Id","State","DefaultLifetimeInMinutes","MinimumLifetimeInMinutes","MaximumLifetimeInMinutes","DefaultLength","IsUsableOnce","IncludeTargetId","IncludeTargetType","ScopedGroupName"
+"TemporaryAccessPass","enabled","60","60","480","8","False","b6206bdf-259d-e182-4a88-94430676cbf1","group","GRP-SSPR-Pilot-Users"

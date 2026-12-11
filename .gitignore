@@ -1,0 +1,51 @@
+﻿# Secrets
+*.secret.*
+*.key
+*.pem
+*.pfx
+*.cer
+*.crt
+.env
+*.env
+terraform.tfvars
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+crash.*.log
+
+# VM files
+*.vhd
+*.vhdx
+*.avhdx
+*.vmcx
+*.vmrs
+
+# ISO files
+*.iso
+
+# Windows / editor
+Thumbs.db
+Desktop.ini
+.vscode/
+
+# Phase 00 local test/log artifacts
+00-laptop-environment/logs/
+00-laptop-environment/terraform-test/
+
+# Phase 13 operational monitoring exports - keep local only
+exports/phase-13-identity-monitoring-reporting/*-raw.json
+exports/phase-13-identity-monitoring-reporting/signins-summary.csv
+exports/phase-13-identity-monitoring-reporting/directory-audits-summary.csv
+
+# Phase 13 local access reporting troubleshooting files
+exports/phase-13-identity-monitoring-reporting/*local*.csv
+
+# Public portfolio safety - raw sign-in and sensitive screenshots
+*signin-raw.json
+*sign-in-raw.json
+*password-change*.png
+*password-reset*.png

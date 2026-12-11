@@ -1,0 +1,4 @@
+"UserPrincipalName","DisplayName","AccountEnabled","AssignedRoles","HasGlobalAdministrator"
+"lab.admin@contosolab.onmicrosoft.com","Lab Admin","True","Global Administrator","True"
+"BG-Admin@contosolab.onmicrosoft.com","BG-Admin-01","True","Global Administrator; Privileged Role Administrator; Security Administrator","True"
+"bg-admin-02@contosolab.onmicrosoft.com","bg-admin-02","True","Global Administrator; Privileged Role Administrator; Security Administrator","True"

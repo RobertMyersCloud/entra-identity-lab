@@ -1,0 +1,5 @@
+"CreatedDateTime","UserPrincipalName","AppDisplayName","ClientAppUsed","ConditionalAccessStatus","StatusErrorCode","StatusFailureReason","AppliedPolicyCount"
+"7/7/2026 4:32:33 PM","test.it01@contosolab.onmicrosoft.com","My Apps","Browser","notApplied","0","Other.","2"
+"7/7/2026 4:31:07 PM","test.it01@contosolab.onmicrosoft.com","My Apps","Browser","notApplied","50055","The password is expired.","2"
+"7/7/2026 4:30:46 PM","test.it01@contosolab.onmicrosoft.com","My Apps","Browser","notApplied","50126","Error validating credentials due to invalid username or password.","0"
+"7/7/2026 4:30:37 PM","test.it01@contosolab.onmicrosoft.com","My Apps","Browser","notApplied","50126","Error validating credentials due to invalid username or password.","0"

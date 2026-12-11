@@ -1,0 +1,3 @@
+"UserPrincipalName","DisplayName","AccountEnabled","MethodId","MethodType"
+"test.hr01@contosolab.onmicrosoft.com","Test HR 01","True","2bc8c5e1-c4be-a8a2-0a02-61075cb973d8","#microsoft.graph.passwordAuthenticationMethod"
+"test.hr01@contosolab.onmicrosoft.com","Test HR 01","True","8d83f9dd-2308-a8b6-9be0-938cc879e77f","#microsoft.graph.microsoftAuthenticatorAuthenticationMethod"

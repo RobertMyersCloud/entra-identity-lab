@@ -1,0 +1,8 @@
+"UserPrincipalName","DisplayName","UserType","AccountEnabled","CurrentSource","OnPremisesSyncEnabled","OnPremisesImmutableId","Phase12Position"
+"test.hr01@contosolab.onmicrosoft.com","Test HR 01","Member","True","Cloud-only",,,"Candidate for design review only"
+"test.it01@contosolab.onmicrosoft.com","Test IT 01","Member","True","Cloud-only",,,"Candidate for design review only"
+"test.supplychain01@contosolab.onmicrosoft.com","Test SupplyChain 01","Member","True","Cloud-only",,,"Candidate for design review only"
+"contractor.vendor01@contosolab.onmicrosoft.com","Contractor Vendor 01","Member","True","Cloud-only",,,"Candidate for design review only"
+"lab.admin@contosolab.onmicrosoft.com","Lab Admin","Member","True","Cloud-only",,,"Keep cloud-only admin"
+"BG-Admin@contosolab.onmicrosoft.com","BG-Admin-01","Member","True","Cloud-only",,,"Keep cloud-only break-glass"
+"bg-admin-02@contosolab.onmicrosoft.com","bg-admin-02","Member","True","Cloud-only",,,"Keep cloud-only break-glass"

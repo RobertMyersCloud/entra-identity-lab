@@ -1,0 +1,2 @@
+"CreatedDateTime","UserPrincipalName","DisplayName","TapMethodId","LifetimeInMinutes","IsUsableOnce","StartDateTime","SecretStoredOutsideGit"
+"7/6/2026 6:08:31 PM","test.hr01@contosolab.onmicrosoft.com","Test HR 01","3ace57e1-f0c9-b3e4-2435-9405d4a964a8","60","True","7/6/2026 11:08:25 PM","C:\Lab\local-secrets\phase03-test-hr01-temporary-access-pass.csv"

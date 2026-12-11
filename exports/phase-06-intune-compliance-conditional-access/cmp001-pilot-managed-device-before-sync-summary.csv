@@ -1,0 +1,2 @@
+"DeviceName","ManagedDeviceId","AzureAdDeviceId","UserPrincipalName","ComplianceState","ManagementAgent","LastSyncDateTime"
+"DESKTOP-LAB01","c1db8f57-4e83-cb7d-f84e-acee964eb7d5","ad4d8e5c-7b93-2f61-fd9c-e6395b730751","test.hr01@contosolab.onmicrosoft.com","compliant","mdm","7/8/2026 9:36:32 AM"

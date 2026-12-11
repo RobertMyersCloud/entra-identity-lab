@@ -1,0 +1,2 @@
+"PolicyName","PolicyId","DeviceDisplayName","UserName","UserPrincipalName","Status","LastReportedDateTime","ComplianceGracePeriodExpirationDateTime"
+"CMP001 - Windows Pilot Compliance - Password Required","4220f546-bb23-f235-fc93-c83cbd6c034b","DESKTOP-LAB01","test.hr01@contosolab.onmicrosoft.com","test.hr01@contosolab.onmicrosoft.com","error","7/8/2026 1:45:38 PM","7/8/2026 1:42:25 PM"

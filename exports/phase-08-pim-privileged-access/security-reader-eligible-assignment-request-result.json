@@ -1,0 +1,38 @@
+{
+  "targetScheduleId": "71bf2e30-7dfb-9fb8-00d9-c3b02044b3e7",
+  "directoryScopeId": "/",
+  "createdDateTime": "2026-07-09T17:29:08.8883935Z",
+  "isValidationOnly": false,
+  "appScopeId": null,
+  "scheduleInfo": {
+    "recurrence": null,
+    "expiration": {
+      "duration": null,
+      "type": "afterDateTime",
+      "endDateTime": "2027-07-09T17:29:10Z"
+    },
+    "startDateTime": "2026-07-09T17:31:10Z"
+  },
+  "completedDateTime": "2026-07-09T17:31:10Z",
+  "principalId": "6e446951-d8c2-f299-5ad7-9cad51b4b52b",
+  "customData": null,
+  "id": "71bf2e30-7dfb-9fb8-00d9-c3b02044b3e7",
+  "createdBy": {
+    "user": {
+      "displayName": null,
+      "id": "98d5b47e-aa06-f4c4-c197-14444e0198d5"
+    },
+    "device": null,
+    "application": null
+  },
+  "action": "adminAssign",
+  "status": "Granted",
+  "approvalId": null,
+  "ticketInfo": {
+    "ticketSystem": null,
+    "ticketNumber": null
+  },
+  "justification": "Phase 08 lab validation - assign Security Reader as eligible access for PIM proof pack",
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#roleManagement/directory/roleEligibilityScheduleRequests/$entity",
+  "roleDefinitionId": "5d6b6bb7-de71-4623-b4af-96380a352509"
+}

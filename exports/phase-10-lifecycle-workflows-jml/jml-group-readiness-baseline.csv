@@ -1,0 +1,7 @@
+"GroupName","GroupId","MemberDisplayName","MemberUPN","MemberObjectId"
+"GRP-AccessReview-Pilot","663f2639-758c-a515-3070-2d228d154a56","Contractor Vendor 01","contractor.vendor01@contosolab.onmicrosoft.com","a67bc3f5-2884-d7a2-a2fe-6bfc4557dc6a"
+"GRP-CA-Exclude-BreakGlass","5dfd31c1-ff3d-76c4-ee29-e1a322bda060","bg-admin-02","bg-admin-02@contosolab.onmicrosoft.com","a80bcd11-9430-4b5e-7716-5a435868bc0f"
+"GRP-CA-Exclude-BreakGlass","5dfd31c1-ff3d-76c4-ee29-e1a322bda060","BG-Admin-01","BG-Admin@contosolab.onmicrosoft.com","f20df8bc-5cd6-9334-fd65-f20a78d6fc0e"
+"GRP-Contractors","7adaeb47-d04c-673b-6fba-4e67f6fc66df","Contractor Vendor 01","contractor.vendor01@contosolab.onmicrosoft.com","a67bc3f5-2884-d7a2-a2fe-6bfc4557dc6a"
+"GRP-HR-Users","51321ccd-d25c-eeeb-8e59-5d01b0413e2f","Test HR 01","test.hr01@contosolab.onmicrosoft.com","80fb6248-385f-067d-7488-f4cece1070ba"
+"GRP-SupplyChain-Users","bc5b5cd8-44cd-2e61-0ec4-cc7f8bfe4b0a","Test SupplyChain 01","test.supplychain01@contosolab.onmicrosoft.com","177b0e96-9e2b-ad53-3ecc-5fba136877ea"

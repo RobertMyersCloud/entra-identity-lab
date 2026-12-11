@@ -1,0 +1,5 @@
+"GroupName","GroupId","MemberDisplayName","MemberUPN","MemberObjectId"
+"GRP-CA-Exclude-BreakGlass","5dfd31c1-ff3d-76c4-ee29-e1a322bda060","bg-admin-02","bg-admin-02@contosolab.onmicrosoft.com","a80bcd11-9430-4b5e-7716-5a435868bc0f"
+"GRP-CA-Exclude-BreakGlass","5dfd31c1-ff3d-76c4-ee29-e1a322bda060","BG-Admin-01","BG-Admin@contosolab.onmicrosoft.com","f20df8bc-5cd6-9334-fd65-f20a78d6fc0e"
+"GRP-PIM-Pilot-Admins","1fa8fd99-f17c-d060-91a5-229bbe396b57","Helpdesk Admin 01","helpdesk.admin01@contosolab.onmicrosoft.com","1b61b7b7-dc9f-546a-db02-0712a23892ea"
+"GRP-PIM-Pilot-Admins","1fa8fd99-f17c-d060-91a5-229bbe396b57","Security Reader 01","security.reader01@contosolab.onmicrosoft.com","6e446951-d8c2-f299-5ad7-9cad51b4b52b"

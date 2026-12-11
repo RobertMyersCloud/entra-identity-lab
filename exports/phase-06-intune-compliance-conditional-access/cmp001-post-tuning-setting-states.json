@@ -1,0 +1,145 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#deviceManagement/managedDevices('c1db8f57-4e83-cb7d-f84e-acee964eb7d5')/deviceCompliancePolicyStates('4220f546-bb23-f235-fc93-c83cbd6c034b')/settingStates",
+  "value": [
+    {
+      "errorCode": 0,
+      "state": "compliant",
+      "sources": [
+        {
+          "sourceType": "deviceConfiguration",
+          "id": "4220f546-bb23-f235-fc93-c83cbd6c034b",
+          "displayName": "CMP001 - Windows Pilot Compliance - Password Required"
+        }
+      ],
+      "userName": null,
+      "currentValue": "",
+      "settingName": null,
+      "userPrincipalName": "test.hr01@contosolab.onmicrosoft.com",
+      "instanceDisplayName": "",
+      "userEmail": null,
+      "errorDescription": "No error code",
+      "setting": "Windows10CompliancePolicy.PasswordMinimumCharacterSetCount",
+      "userId": "80fb6248-385f-067d-7488-f4cece1070ba"
+    },
+    {
+      "errorCode": 0,
+      "state": "compliant",
+      "sources": [
+        {
+          "sourceType": "deviceConfiguration",
+          "id": "4220f546-bb23-f235-fc93-c83cbd6c034b",
+          "displayName": "CMP001 - Windows Pilot Compliance - Password Required"
+        }
+      ],
+      "userName": null,
+      "currentValue": "",
+      "settingName": null,
+      "userPrincipalName": "test.hr01@contosolab.onmicrosoft.com",
+      "instanceDisplayName": "",
+      "userEmail": null,
+      "errorDescription": "No error code",
+      "setting": "Windows10CompliancePolicy.PasswordExpirationDays",
+      "userId": "80fb6248-385f-067d-7488-f4cece1070ba"
+    },
+    {
+      "errorCode": 0,
+      "state": "compliant",
+      "sources": [
+        {
+          "sourceType": "deviceConfiguration",
+          "id": "4220f546-bb23-f235-fc93-c83cbd6c034b",
+          "displayName": "CMP001 - Windows Pilot Compliance - Password Required"
+        }
+      ],
+      "userName": null,
+      "currentValue": "",
+      "settingName": null,
+      "userPrincipalName": "test.hr01@contosolab.onmicrosoft.com",
+      "instanceDisplayName": "",
+      "userEmail": null,
+      "errorDescription": "No error code",
+      "setting": "Windows10CompliancePolicy.PasswordPreviousPasswordBlockCount",
+      "userId": "80fb6248-385f-067d-7488-f4cece1070ba"
+    },
+    {
+      "errorCode": 0,
+      "state": "compliant",
+      "sources": [
+        {
+          "sourceType": "deviceConfiguration",
+          "id": "4220f546-bb23-f235-fc93-c83cbd6c034b",
+          "displayName": "CMP001 - Windows Pilot Compliance - Password Required"
+        }
+      ],
+      "userName": null,
+      "currentValue": "",
+      "settingName": null,
+      "userPrincipalName": "test.hr01@contosolab.onmicrosoft.com",
+      "instanceDisplayName": "",
+      "userEmail": null,
+      "errorDescription": "No error code",
+      "setting": "Windows10CompliancePolicy.PasswordMinimumLength",
+      "userId": "80fb6248-385f-067d-7488-f4cece1070ba"
+    },
+    {
+      "errorCode": 0,
+      "state": "compliant",
+      "sources": [
+        {
+          "sourceType": "deviceConfiguration",
+          "id": "4220f546-bb23-f235-fc93-c83cbd6c034b",
+          "displayName": "CMP001 - Windows Pilot Compliance - Password Required"
+        }
+      ],
+      "userName": null,
+      "currentValue": "",
+      "settingName": null,
+      "userPrincipalName": "test.hr01@contosolab.onmicrosoft.com",
+      "instanceDisplayName": "",
+      "userEmail": null,
+      "errorDescription": "No error code",
+      "setting": "Windows10CompliancePolicy.PasswordMinutesOfInactivityBeforeLock",
+      "userId": "80fb6248-385f-067d-7488-f4cece1070ba"
+    },
+    {
+      "errorCode": 0,
+      "state": "notApplicable",
+      "sources": [
+        {
+          "sourceType": "deviceConfiguration",
+          "id": "4220f546-bb23-f235-fc93-c83cbd6c034b",
+          "displayName": "CMP001 - Windows Pilot Compliance - Password Required"
+        }
+      ],
+      "userName": null,
+      "currentValue": "",
+      "settingName": null,
+      "userPrincipalName": "test.hr01@contosolab.onmicrosoft.com",
+      "instanceDisplayName": "",
+      "userEmail": null,
+      "errorDescription": "No error code",
+      "setting": "Windows10CompliancePolicy.PasswordRequiredToUnlockFromIdle",
+      "userId": "80fb6248-385f-067d-7488-f4cece1070ba"
+    },
+    {
+      "errorCode": 0,
+      "state": "compliant",
+      "sources": [
+        {
+          "sourceType": "deviceConfiguration",
+          "id": "4220f546-bb23-f235-fc93-c83cbd6c034b",
+          "displayName": "CMP001 - Windows Pilot Compliance - Password Required"
+        }
+      ],
+      "userName": null,
+      "currentValue": "",
+      "settingName": null,
+      "userPrincipalName": "test.hr01@contosolab.onmicrosoft.com",
+      "instanceDisplayName": "",
+      "userEmail": null,
+      "errorDescription": "No error code",
+      "setting": "Windows10CompliancePolicy.PasswordRequired",
+      "userId": "80fb6248-385f-067d-7488-f4cece1070ba"
+    }
+  ]
+}

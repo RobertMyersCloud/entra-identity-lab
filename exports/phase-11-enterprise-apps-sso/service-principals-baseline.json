@@ -1,0 +1,1272 @@
+{
+  "@odata.nextLink": "https://graph.microsoft.com/v1.0/servicePrincipals?$select=id%2cdisplayName%2cappId%2cservicePrincipalType%2cappOwnerOrganizationId%2caccountEnabled%2cappRoleAssignmentRequired%2ctags%2ccreatedDateTime&$top=999&$skiptoken=RFNwdAIAAQAAADVTZXJ2aWNlUHJpbmNpcGFsXzU0ZGE3YTY1LWYxYTctNGNiNy1hOGVhLWVlNWE1ZTM3OGRmMDVTZXJ2aWNlUHJpbmNpcGFsXzU0ZGE3YTY1LWYxYTctNGNiNy1hOGVhLWVlNWE1ZTM3OGRmMAAAAAAAAAAAAAAA",
+  "value": [
+    {
+      "appId": "05ebfa17-16e0-4b7b-84e1-7157f381fa75",
+      "id": "e7a533e3-e5e8-6552-c39c-8de3a0488d90",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:58:07Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Teams NRT DLP Ingestion Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "5312ba93-180d-4a82-1eac-4fa785897920",
+      "id": "6e74bb51-71ed-6406-0c9a-565c0e8e1c8c",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2025-12-30T20:56:21Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "MCAPI Authorization Prod",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "98740bd6-7665-5923-1090-3abc662d8789",
+      "id": "769dc634-c5f8-fe2e-52b5-cbe9bade1288",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:58:00Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "MicrosoftEndpointDLP",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "a7a81941-cc2a-2c0a-6b36-8a70891ca918",
+      "id": "2a2ee511-8a2e-1008-a3a6-aab6c9765496",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-06T17:57:46Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Virtual Desktop",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "47b1ada5-2341-0916-79f8-b9a54abceb5e",
+      "id": "d683d438-2a3d-dc79-6380-647782520b5e",
+      "tags": [],
+      "createdDateTime": "2025-12-31T14:24:45Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Traffic Manager and DNS",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "20985909-48a4-7cec-9ad1-9ab5a88c6415",
+      "id": "09ee1757-9280-7eea-6f76-be3d97b68ae5",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:58:02Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "O365 Demeter",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "e1996bb1-4e3b-105d-033c-6fe4328b3d3e",
+      "id": "9ecc5586-d404-4229-0839-7a294a97d652",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens"
+      ],
+      "createdDateTime": "2026-07-06T17:58:07Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Flow Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "963dae81-e439-bc40-d027-c71e63ab66f5",
+      "id": "4bc85560-e1f3-8627-dd62-371baa1833f5",
+      "tags": [],
+      "createdDateTime": "2026-07-07T16:38:58Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Common Data Service License Management",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "d01e8e87-cef6-06df-ecea-0880922d791e",
+      "id": "401bf8ac-82f9-3e88-c540-8a418f63a2b1",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:58:01Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Power Platform API",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "a9783b2d-1166-6ed6-4422-73c3a585997c",
+      "id": "ada95363-a874-86c8-7405-5325d02e162c",
+      "tags": [
+        "disableLegacyUserImpersonationResource"
+      ],
+      "createdDateTime": "2025-12-31T14:20:32Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Modern Contact Master",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "97a7a30f-822d-0a94-2da3-0075c626738d",
+      "id": "7d3044e5-c165-c1c7-1ef3-6cd36b187f12",
+      "tags": [],
+      "createdDateTime": "2025-12-31T13:50:09Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Billing RP",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "9b85d154-c9e8-dcba-480b-61df5c97e95d",
+      "id": "d590995a-062c-e234-cb50-3c264afe3909",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens"
+      ],
+      "createdDateTime": "2026-07-06T17:57:36Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "ProjectWorkManagement",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "338a693a-cf7a-c880-08ee-06626f7aea96",
+      "id": "8dc424f6-d4e9-bdc7-ac1e-7e68120a907e",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens"
+      ],
+      "createdDateTime": "2026-07-06T17:58:03Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Mobile Application Management",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "be5cbfc6-b82f-7f37-8190-0d71ea070740",
+      "id": "4b025362-c7af-87aa-6579-6a68d24deee2",
+      "tags": [],
+      "createdDateTime": "2026-07-06T19:31:37Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Power Platform Policy TIRPS CM - PROD",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "446ecc8d-a0ac-94b0-5b9f-60706535c44f",
+      "id": "c5f3544c-add5-6f91-2686-c3edfa23f2dd",
+      "tags": [],
+      "createdDateTime": "2026-01-02T22:48:40Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Managed Disks Resource Provider",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "98ed5c5d-fb58-d424-067c-7413b6b49892",
+      "id": "ef18619f-f9b7-c33d-2410-27828e9df889",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens"
+      ],
+      "createdDateTime": "2026-07-06T17:58:04Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Teams Chat Aggregator",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "d5119c82-5237-879c-b253-e28deb475f0c",
+      "id": "4c6b240d-e700-9f87-00ff-fd6acb8906dc",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:57:45Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Windows 365",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "f768013f-1b39-c857-b4f4-b5029862aeb0",
+      "id": "2f4d2fa9-1af8-bb4d-29d1-43233ef93f0f",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource"
+      ],
+      "createdDateTime": "2026-01-03T01:53:20Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Defender for Cloud Pricing Resource Provider",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "dedd90ed-2502-2652-d6f9-46dc34cc5f14",
+      "id": "a00097f8-93f4-1714-7e7e-9bc0bbb4f38c",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens"
+      ],
+      "createdDateTime": "2026-07-06T17:57:35Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Intune",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "a3e7457e-527e-6a26-e0c3-8af3bf7fcc79",
+      "id": "a69e947f-a5c9-4765-7f05-b58fb1a99f2d",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource"
+      ],
+      "createdDateTime": "2026-07-06T18:08:08Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "People Profile Event Proxy",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "8b907236-ba0f-7707-1dc5-3bc0b1fe0ffb",
+      "id": "1d2c140d-b267-d054-556a-78cf8bff94e4",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource"
+      ],
+      "createdDateTime": "2026-07-06T17:58:05Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Teams - Teams And Channels Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "f279309a-275f-b78a-7726-6ff74b6b73f5",
+      "id": "6a732de3-1eab-f17a-1930-a29762bd22b1",
+      "tags": [],
+      "createdDateTime": "2026-01-03T12:22:18Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Key Vault Managed HSM Key Governance Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "98a8e344-4895-a040-50f2-1a572ab5cd40",
+      "id": "7f85c9a4-0594-ba19-2f81-31fedd82f050",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2025-12-31T13:50:02Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Management Groups",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "f196df8c-7ffe-feb8-896c-e9c14622106a",
+      "id": "0467aee0-2658-acd2-703d-ccbfb91ac18c",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-01-02T22:50:57Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "ResourceHealthRP",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "4beae76d-2361-3fea-c45a-4c76c29d6b6d",
+      "id": "418a5c3e-974a-cab1-b556-6d5b17d84bf3",
+      "tags": [],
+      "createdDateTime": "2026-07-06T18:08:13Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Office Licensing Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "3d20cbf9-0ae7-882d-a0e0-bc27cb9542a6",
+      "id": "3b059364-eab6-cff2-0c00-41a2a03cf001",
+      "tags": [],
+      "createdDateTime": "2026-01-03T01:53:20Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Threat Protection",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "8fd678f1-f25a-01e9-7f9e-05fd25eb8cab",
+      "id": "91c05e41-d82a-49eb-0b86-b89d41ba1b15",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:57:45Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "OCaaS Worker Services",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "991a06f6-2ee5-3748-4174-7c88709c0c91",
+      "id": "665ae510-5b76-5921-1722-cb6b8c75fa76",
+      "tags": [],
+      "createdDateTime": "2026-01-03T18:21:24Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Metrics Monitor API",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "83469827-6acc-281d-05d5-28394f52d8df",
+      "id": "847e61d6-f8a0-6faf-2895-76fb2bb22448",
+      "tags": [
+        "WindowsAzureActiveDirectoryIntegratedApp"
+      ],
+      "createdDateTime": "2026-07-06T15:57:43Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Graph Command Line Tools",
+      "appOwnerOrganizationId": "f9b52aad-c96a-8f90-567a-1c8c7075fe27",
+      "accountEnabled": true
+    },
+    {
+      "appId": "158a63f2-e1a7-0c07-b83b-e2b260d303b0",
+      "id": "8ec4c2f5-073d-bea4-9dd9-4f1d282cccfa",
+      "tags": [],
+      "createdDateTime": "2025-12-31T13:52:35Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "AADReporting",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "a69bb48a-eea0-fcb9-61ba-5fcaf4ea904f",
+      "id": "2b16e9d5-a002-73b9-e061-dc8ce8c94c9c",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2025-12-31T13:50:00Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Resource Graph",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "980b5baf-cec9-7b3b-a871-8f14259bee14",
+      "id": "2465429b-719c-6370-8cca-bc8c965fc453",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource",
+        "GitCreatedApp"
+      ],
+      "createdDateTime": "2026-04-30T02:48:38Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Dunloe Dataplane Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "923ae0f0-e19f-2b79-8dd0-ad0dc93b8217",
+      "id": "14add7c4-0393-280d-42fc-614cc3b0d733",
+      "tags": [],
+      "createdDateTime": "2026-01-18T00:25:03Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Request Approvals Read Platform",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "361309e1-812c-6378-8443-9363e2e5c8a9",
+      "id": "257ff20b-30a3-f7b4-0320-146e51c93daa",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens",
+        "disableLegacyUserImpersonationResource"
+      ],
+      "createdDateTime": "2026-07-06T17:57:36Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Skype for Business Online",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "242a7395-63cc-32a4-7497-79ac6a6ff984",
+      "id": "f89cf40a-b34a-e751-9db6-e75ee4132d03",
+      "tags": [
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-06T17:57:34Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Multi-Factor Auth Connector",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "35fb1704-79b6-8a62-639d-9348d7dc4d48",
+      "id": "939d31fe-46c9-27ed-9270-40b9508beb33",
+      "tags": [],
+      "createdDateTime": "2025-12-31T13:49:59Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Policy Administration Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "83085419-75a3-6062-244f-9938359ff952",
+      "id": "57eb64b7-67ea-d767-0bfe-a5b70f0a62ea",
+      "tags": [],
+      "createdDateTime": "2026-01-02T22:48:40Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Windows VM Sign-In",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "ca945a95-5eb1-8ee6-edde-952b79ece165",
+      "id": "1fcbdc2e-4626-150c-c1f0-d269ffcf2625",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-06T17:57:51Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Substrate-FileWatcher",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "574da067-6039-0ea6-b836-f06990ec4760",
+      "id": "f21807aa-676a-55f1-a8fb-0a178ad31c5a",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:57:45Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "OCaaS Client Interaction Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "f5a822bf-de77-7638-e8cf-4000370593c7",
+      "id": "73cae31e-ab09-6a78-4b1a-f6c6fd0d55a8",
+      "tags": [],
+      "createdDateTime": "2025-12-31T13:51:54Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "aciapi",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "e1c12480-bc14-9946-5b74-69e7b0360aac",
+      "id": "7a6ed784-1e11-18e0-dbc0-f35548106441",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:57:42Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Exchange Online Protection",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "e8d82aee-600e-08ff-f2de-c95e5d2697fb",
+      "id": "fd9adc40-b929-c320-e089-20f465ce10de",
+      "tags": [],
+      "createdDateTime": "2026-07-06T18:02:14Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Teams User Profile Search Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "7536a583-22f4-34f3-8da3-fac23eebdff8",
+      "id": "0d8802ce-9daa-85ef-61e7-cad33bd52474",
+      "tags": [],
+      "createdDateTime": "2025-12-31T13:52:38Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Portal",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "d05e69b8-8235-4975-c01e-b3c19e19d527",
+      "id": "9c2966eb-da49-06f8-09b2-005a7f9ed102",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:47:31Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "CloudLicensingSystem",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "c1453c2a-86fc-2fd4-85a5-b728e8d59819",
+      "id": "41f849c2-0e12-5e45-bd67-966f36139ba5",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:58:06Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Skype Core Calling Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "49066620-e18b-7770-2e1a-2298a1a3247e",
+      "id": "ffd9f083-bc3b-b76c-51fa-e87c72b23625",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:58:06Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Teams ATP Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "f4eea0df-31ef-b4dc-84d5-e5515bf1de05",
+      "id": "23dabe94-6bf7-ecb6-93b7-f73746495f6a",
+      "tags": [],
+      "createdDateTime": "2026-01-03T02:03:23Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "MicrosoftGuestConfiguration",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "8b5bb741-58b6-5d67-c538-51199a9d01a7",
+      "id": "e4908098-5503-3e0a-0b70-76ea262601fc",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-06T17:57:34Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Universal Print",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "cc786d27-b045-8349-5130-abb0c2aeaf96",
+      "id": "a36bdeea-f771-6784-ad14-4908d15fde36",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource",
+        "GitCreatedApp"
+      ],
+      "createdDateTime": "2026-01-02T22:48:40Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Storage Data Management RP Prod FPA",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "cb5e6e8f-023a-464b-a0dc-376db492d2bc",
+      "id": "78b74d2b-5d55-3db2-ce6e-1c1c4f44a82a",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource",
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens"
+      ],
+      "createdDateTime": "2026-07-06T17:47:08Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Office365 Shell SS-Server Default",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "92b5c433-4642-8b16-bd95-833d6dc3ef32",
+      "id": "fc9f27e0-b93a-ffbd-cab2-7fecc9b0d95e",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource"
+      ],
+      "createdDateTime": "2026-07-06T17:59:41Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Exchange Rbac",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "d053e055-bf58-3e53-d796-86c280066214",
+      "id": "ea6ad4f9-69e3-f8ba-fb40-b4e628cc2896",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:57:43Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "O365 Secure Score",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "db39783f-b14c-582c-4c97-6fe9a09c557d",
+      "id": "e4af7876-60e0-96c0-cbda-5068f82ca003",
+      "tags": [],
+      "createdDateTime": "2025-12-30T20:56:21Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "IAM Supportability",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "5bd6096c-552a-6d21-afcf-2899d9b225c8",
+      "id": "464c0f1c-4a65-ac70-c9ce-b8d7d87d84e8",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-01-02T22:48:40Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Compute Recommendation Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "4944394d-1ebe-2444-6ab5-cedcea29b700",
+      "id": "f7006479-7e34-6bc9-b448-3220a54bb02c",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2025-12-31T19:37:28Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Advisor",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "df9e1941-7a9f-5d58-0f07-511be3190252",
+      "id": "6f0b5a26-aa3a-57ec-97d1-a1694a253e48",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens"
+      ],
+      "createdDateTime": "2026-07-06T17:57:34Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Cloud App Security",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "894859b5-0f05-d221-6dc7-a7a491ca2468",
+      "id": "8441b4ef-e6d9-0d8f-504b-40ddf893ed09",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource",
+        "GitCreatedApp"
+      ],
+      "createdDateTime": "2026-02-10T03:25:34Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Narada Notification Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "9de26e21-44f6-13cb-e929-165fc47ce187",
+      "id": "be407d08-2e2a-4396-2cf8-d75fea593a9c",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-06T17:58:01Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Multi-Factor Auth Client",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "7c8e80c6-0e87-f495-a0fc-a42963a4d78a",
+      "id": "6092fc05-3eab-ffa1-0fa0-cdc91c4e2ba5",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource"
+      ],
+      "createdDateTime": "2026-07-06T17:57:48Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Office Shredding Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "691f45e1-a2d7-22c9-4831-cfa143e1dc89",
+      "id": "f5f0c9aa-3d2b-923a-b5f2-d20de530c2e3",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-01-02T22:48:40Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Storage Resource Provider",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "ea76602b-fc34-4be4-5a36-0dcfca5cb270",
+      "id": "6c11e59a-9baa-3572-8621-e5e3ce395bf2",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource",
+        "GitCreatedApp"
+      ],
+      "createdDateTime": "2026-01-03T01:53:20Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "PROD Microsoft Defender For Cloud XDR",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "e74f8952-083a-d94b-c144-4e65d5be3080",
+      "id": "b4b3b1c1-eda5-ebdc-c31d-a9d41bdacb2b",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens"
+      ],
+      "createdDateTime": "2026-07-06T17:57:43Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Service Trust",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "4660ff80-defd-61fd-db8e-35af7d0c7508",
+      "id": "7a11f4be-6e8c-b554-5019-fb37fb0c6c04",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource",
+        "GitCreatedApp"
+      ],
+      "createdDateTime": "2026-01-03T01:53:21Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Defender for Cloud",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "8c1247ac-094e-72ca-2a3e-dc46b19e5c5f",
+      "id": "34f81d26-1324-0854-589e-13298474fa4f",
+      "tags": [],
+      "createdDateTime": "2026-01-02T22:48:40Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Storage Discovery Resource Provider",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "1d76b51f-42be-4dc8-b8f1-f575e26edc37",
+      "id": "b3e874fa-e18b-0444-fef2-f86051e9cab3",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:58:05Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Skype and Teams Tenant Admin API",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "92d2dd22-83ad-d72f-28e6-8db2653bb547",
+      "id": "9eac406d-6542-2c21-7506-c4f1af026e24",
+      "tags": [],
+      "createdDateTime": "2026-01-03T14:16:37Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "ManagedIdentity",
+      "displayName": "CloudPosture/securityOperators/DefenderCSPMSecurityOperator",
+      "appOwnerOrganizationId": null,
+      "accountEnabled": true
+    },
+    {
+      "appId": "aa5d5ad7-096f-fd2a-9888-af72861c76da",
+      "id": "b9631df2-65f7-1349-ff58-783ab305b20b",
+      "tags": [],
+      "createdDateTime": "2026-07-07T16:32:36Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "My Apps",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "6024073e-624f-2c0c-d602-62e80e796e7c",
+      "id": "6b361336-85cc-f035-1bcf-1780b48a76e2",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:47:07Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "M365 Admin Services",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "dc74922a-507d-217b-13de-34c3213bab2e",
+      "id": "618565dc-7fd0-083e-3900-099e202defdf",
+      "tags": [],
+      "createdDateTime": "2026-07-07T02:05:23Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Data Classification Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "6ba972aa-99c2-5fe4-fe00-1460e277d45a",
+      "id": "3003b91f-b4ee-8262-3b88-b0d74c7df7e7",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:47:35Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Marketplace Catalog",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "bffca494-0423-6a79-d2b4-89c116a3e157",
+      "id": "015eba96-7b38-e063-7bad-aeabab6d5cc3",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-01-03T01:56:59Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure AD Notification",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "1cac253b-b24e-c055-38fd-bcfe1fc4550c",
+      "id": "293cc17c-9c35-d7fb-5bc8-d90928286c4e",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-06T17:57:42Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "OfficeClientService",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "72ecba7a-f103-9986-1f20-3180ba185b04",
+      "id": "33cd4483-4ab4-f84c-2163-9950f5b14c67",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource"
+      ],
+      "createdDateTime": "2026-01-02T22:48:40Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Files",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "43c74d02-d216-e2ed-3be9-ba02132bbc27",
+      "id": "31b0240c-cc7d-a87f-3a20-7e58920de5fe",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-06T17:58:04Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Windows AutoPilot Service API",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "729d31aa-163d-0f70-3b7c-45594c1548ea",
+      "id": "11636afe-4ab4-5b63-0849-58366a37a6d2",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens",
+        "disableLegacyUserImpersonationResource"
+      ],
+      "createdDateTime": "2026-07-06T17:57:43Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Bing",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "fac0d724-ef45-7523-8cb1-519456399427",
+      "id": "4d9e3eef-af0a-8af7-d2ec-b5e83e02f4bf",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-06T17:57:43Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "OneProfile Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "55761bae-6e64-be37-cef4-31d28e14bc82",
+      "id": "6a87bfa5-4c0f-b428-4de1-33b7d7d5d478",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens"
+      ],
+      "createdDateTime": "2026-07-06T17:47:07Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Office 365 Portal",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "ee85ca78-5195-37f1-16a0-6d2a0355e597",
+      "id": "c80c103f-e9bc-a20a-a29e-28543bbac212",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:58:07Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Teams NRT DLP Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "8f5baa97-4514-335c-a549-920339099057",
+      "id": "83834a19-9760-fbd0-5b57-a719ec1a9718",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens"
+      ],
+      "createdDateTime": "2026-07-06T17:57:44Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Connectors",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "1e90ffd0-1eea-0769-ec9b-d5944dfe8cef",
+      "id": "aec78a9f-550a-1c01-f2fa-8b388ea9e3e9",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:57:44Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Information Protection Sync Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "bc349bbd-df34-789d-22b8-955d10ad4c82",
+      "id": "85c62f2b-ec69-6f35-83d8-dea4a6d5b9ca",
+      "tags": [],
+      "createdDateTime": "2026-01-03T18:21:23Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Application Insights Configuration Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "5f2df4e8-28d4-9889-86f0-150a5811341e",
+      "id": "576760ed-d3be-908f-d841-567174c81bb9",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-07T22:43:26Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Intune MonoDeviceService ConfidentialClient",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "d8fc77ab-5ec5-23c1-984b-0f6e83cc9f0c",
+      "id": "490d41bc-e658-abcd-049c-9135f7398e22",
+      "tags": [],
+      "createdDateTime": "2026-07-06T15:48:47Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft password reset service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "8708cffe-4ae5-b927-3bfa-16396e7bb424",
+      "id": "c9c041b7-acdb-f427-3f8c-e2dbbea63f96",
+      "tags": [],
+      "createdDateTime": "2026-01-03T18:21:23Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure Monitor System",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "45705556-3650-8d77-315e-f5e4baf2aa99",
+      "id": "14146ddf-7891-2c1b-36fa-0e93882bde7a",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-01-02T22:48:40Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Compute Usage Provider",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "c397b5c4-7038-318d-2c97-77cbf60f09ad",
+      "id": "eaf0aafb-db25-84a5-e25e-397d649b562c",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens"
+      ],
+      "createdDateTime": "2026-07-06T17:59:45Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "SharePoint Framework Azure AD Helper",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "c1b2fedc-b377-170c-dd58-450b6e4aa781",
+      "id": "db1ada72-6f7a-1cad-deaf-9683f41eb197",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-06T18:08:19Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Office365DirectorySynchronizationService",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "8afe111b-bee5-d8fe-40a8-7ee7ad9c85c7",
+      "id": "62529a5f-3d7d-1611-6cc6-b4aca1196ef5",
+      "tags": [],
+      "createdDateTime": "2025-12-31T14:24:45Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Azure DNS",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "d4886787-a26e-4831-7ecd-a9fd699a5992",
+      "id": "f5f95252-ca46-2545-453d-389462170fff",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:57:59Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Forms",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "a79e0066-0af7-2d04-148f-2ef0c62a250b",
+      "id": "431ce338-1f3b-c194-03ae-b716741a9c4f",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-07T22:43:58Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Intune Grouping and Targeting Client Prod",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "d4b3432c-8c2d-c4ec-21e1-bd41c0f5963e",
+      "id": "c34c4b7f-67a2-2b67-13ae-133b88507edf",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens",
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-06T17:57:51Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Media Analysis and Transformation Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "284b0a93-75c3-22b9-b09d-fe49d76aa26c",
+      "id": "3134c43f-9baf-36be-b9f9-389ace548d7e",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-01-03T02:03:24Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Policy Insights Provider Data Plane",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "1f185939-919f-563c-745c-f9cf7e37fbb8",
+      "id": "eef45dac-37f1-4f53-ba3d-7ca60ee85a61",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:57:33Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Office 365 Exchange Online",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "2b020c9c-28bd-79fb-e420-3a2b8fc8c5a6",
+      "id": "ac36a8f0-8573-2584-6ad0-5096d210e102",
+      "tags": [],
+      "createdDateTime": "2025-12-31T13:52:42Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "CPIM Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "c0b12f47-7be8-367c-3707-45f0d80b22d4",
+      "id": "c70fe096-11ca-5ce3-7963-61d6586d7535",
+      "tags": [
+        "disableLegacyUserImpersonationClient",
+        "disableLegacyUserImpersonationResource",
+        "GitCreatedApp"
+      ],
+      "createdDateTime": "2025-12-31T14:24:45Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "networkcopilotRP",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "f419e5c4-cd4d-4aa6-1d8e-6b5e4aae6c98",
+      "id": "5a37598e-8769-6d8c-e37b-59b2cad38ada",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:58:07Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft Flow CDS Integration Service",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "42727b68-5e2d-ad5c-44f2-055946c7aac0",
+      "id": "f41d6291-578f-f467-f71e-d2a6156d42ac",
+      "tags": [
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-06T18:02:17Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Skype Teams Firehose",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "79e72306-cf64-ba33-4426-47617b3e50fa",
+      "id": "89d3f418-6373-b0eb-1a09-d9cafdf8fe41",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:47:35Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Microsoft PrivateStore",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "2178cde5-4d3e-e72d-d666-0412cd5816ac",
+      "id": "efba5eab-7056-5fe4-107f-a82b643497c3",
+      "tags": [],
+      "createdDateTime": "2026-07-06T17:58:01Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Customer Service Trial PVA - readonly",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    },
+    {
+      "appId": "4eb22c2b-f33d-295a-99cd-c4ca1442ffe5",
+      "id": "1f89107b-b429-d639-50ce-298ddd11f862",
+      "tags": [
+        "disableAcceptingTenantedPassthroughTokens",
+        "disableRequestingTenantedPassthroughTokens",
+        "disableLegacyUserImpersonationResource",
+        "disableLegacyUserImpersonationClient"
+      ],
+      "createdDateTime": "2026-07-06T17:58:03Z",
+      "appRoleAssignmentRequired": false,
+      "servicePrincipalType": "Application",
+      "displayName": "Intune CMDeviceService",
+      "appOwnerOrganizationId": "6a62ff93-e7a1-e84b-2924-1afb36149f9b",
+      "accountEnabled": true
+    }
+  ],
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#servicePrincipals(id,displayName,appId,servicePrincipalType,appOwnerOrganizationId,accountEnabled,appRoleAssignmentRequired,tags,createdDateTime)"
+}

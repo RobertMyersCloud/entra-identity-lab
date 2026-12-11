@@ -1,0 +1,4 @@
+{
+  "value": [],
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#applications(id,displayName,appId,signInAudience,createdDateTime,appRoles,web)"
+}

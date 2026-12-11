@@ -1,0 +1,3 @@
+"DisplayName","UserPrincipalName","Id","AccountEnabled","UserType","JobTitle","Department","UsageLocation","CreatedDateTime"
+"Test HR 01","test.hr01@contosolab.onmicrosoft.com","80fb6248-385f-067d-7488-f4cece1070ba","True","Member","HR Specialist","Human Resources","US","7/6/2026 5:37:59 PM"
+"Test IT 01","test.it01@contosolab.onmicrosoft.com","7216f8f6-4870-3420-d9f3-fdb3d4558a40","True","Member","IT Support Analyst","Information Technology","US","7/6/2026 5:37:59 PM"

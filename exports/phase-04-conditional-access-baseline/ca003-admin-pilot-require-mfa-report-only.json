@@ -1,0 +1,58 @@
+{
+  "templateId": null,
+  "displayName": "CA003 - Admin Pilot Require MFA - Report Only",
+  "conditions": {
+    "platforms": null,
+    "servicePrincipalRiskLevels": [],
+    "userRiskLevels": [],
+    "applications": {
+      "includeAuthenticationContextClassReferences": [],
+      "applicationFilter": null,
+      "includeUserActions": [],
+      "includeApplications": [
+        "All"
+      ],
+      "excludeApplications": []
+    },
+    "signInRiskLevels": [],
+    "users": {
+      "includeGroups": [
+        "1fa8fd99-f17c-d060-91a5-229bbe396b57"
+      ],
+      "includeGuestsOrExternalUsers": null,
+      "excludeGuestsOrExternalUsers": null,
+      "excludeUsers": [],
+      "includeUsers": [],
+      "excludeRoles": [],
+      "includeRoles": [],
+      "excludeGroups": [
+        "5dfd31c1-ff3d-76c4-ee29-e1a322bda060"
+      ]
+    },
+    "clientAppTypes": [
+      "browser",
+      "mobileAppsAndDesktopClients"
+    ],
+    "clientApplications": null,
+    "devices": null,
+    "insiderRiskLevels": null,
+    "locations": null,
+    "authenticationFlows": null
+  },
+  "deletedDateTime": null,
+  "sessionControls": null,
+  "grantControls": {
+    "customAuthenticationFactors": [],
+    "operator": "OR",
+    "termsOfUse": [],
+    "builtInControls": [
+      "mfa"
+    ],
+    "authenticationStrength": null,
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies('e32d3051-fa5a-cbfa-2859-c91664f1530b')/grantControls/authenticationStrength/$entity"
+  },
+  "id": "e32d3051-fa5a-cbfa-2859-c91664f1530b",
+  "createdDateTime": "2026-07-07T19:37:06.5705216Z",
+  "modifiedDateTime": null,
+  "state": "enabledForReportingButNotEnforced"
+}

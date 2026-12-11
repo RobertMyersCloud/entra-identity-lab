@@ -1,0 +1,20 @@
+{
+  "includeTargets": [
+    {
+      "isRegistrationRequired": false,
+      "id": "all_users",
+      "targetType": "group"
+    }
+  ],
+  "minimumLifetimeInMinutes": 60,
+  "state": "enabled",
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#authenticationMethodConfigurations/$entity",
+  "defaultLifetimeInMinutes": 60,
+  "isUsableOnce": false,
+  "includeTargets@odata.context": "https://graph.microsoft.com/v1.0/$metadata#policies/authenticationMethodsPolicy/authenticationMethodConfigurations('TemporaryAccessPass')/microsoft.graph.temporaryAccessPassAuthenticationMethodConfiguration/includeTargets",
+  "excludeTargets": [],
+  "defaultLength": 8,
+  "id": "TemporaryAccessPass",
+  "maximumLifetimeInMinutes": 480,
+  "@odata.type": "#microsoft.graph.temporaryAccessPassAuthenticationMethodConfiguration"
+}

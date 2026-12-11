@@ -1,0 +1,8 @@
+{
+  "catalog": {
+    "id": "b2197e3f-c2ea-4e64-2e5f-b194453df003"
+  },
+  "displayName": "AP001 - Contractor Access Package - Hidden Pilot",
+  "isHidden": true,
+  "description": "Phase 09 hidden pilot access package shell for contractor access governance. No resources, policies, or assignments added during creation."
+}

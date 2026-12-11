@@ -1,0 +1,6 @@
+"UserPrincipalName","DisplayName","AccountEnabled","MethodId","MethodType"
+"test.finance01@contosolab.onmicrosoft.com","Test Finance 01","True","2bc8c5e1-c4be-a8a2-0a02-61075cb973d8","#microsoft.graph.passwordAuthenticationMethod"
+"test.finance01@contosolab.onmicrosoft.com","Test Finance 01","True","45dc4f2a-4f69-7741-fdd3-40f3904b5e4b","#microsoft.graph.microsoftAuthenticatorAuthenticationMethod"
+"test.hr01@contosolab.onmicrosoft.com","Test HR 01","True","2bc8c5e1-c4be-a8a2-0a02-61075cb973d8","#microsoft.graph.passwordAuthenticationMethod"
+"test.it01@contosolab.onmicrosoft.com","Test IT 01","True","2bc8c5e1-c4be-a8a2-0a02-61075cb973d8","#microsoft.graph.passwordAuthenticationMethod"
+"test.supplychain01@contosolab.onmicrosoft.com","Test SupplyChain 01","True","2bc8c5e1-c4be-a8a2-0a02-61075cb973d8","#microsoft.graph.passwordAuthenticationMethod"

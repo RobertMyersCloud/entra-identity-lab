@@ -1,0 +1,2 @@
+"DisplayName","Id","State","IncludeGroups","ExcludeGroups","SignInRiskLevels","GrantControls","CreateResult"
+"CA005 - Pilot Require MFA for Sign-In Risk - Report Only","16285861-0b6c-572a-c4c6-f9a873293354","enabledForReportingButNotEnforced","8dbf7b99-4170-15ff-6500-fd92ebf76c53","5dfd31c1-ff3d-76c4-ee29-e1a322bda060","medium; high","mfa","Created"

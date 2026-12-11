@@ -1,0 +1,14 @@
+{
+  "principalId": "6e446951-d8c2-f299-5ad7-9cad51b4b52b",
+  "scheduleInfo": {
+    "startDateTime": "2026-07-09T17:31:10Z",
+    "expiration": {
+      "endDateTime": "2027-07-09T17:29:10Z",
+      "type": "AfterDateTime"
+    }
+  },
+  "roleDefinitionId": "5d6b6bb7-de71-4623-b4af-96380a352509",
+  "justification": "Phase 08 lab validation - assign Security Reader as eligible access for PIM proof pack",
+  "directoryScopeId": "/",
+  "action": "AdminAssign"
+}

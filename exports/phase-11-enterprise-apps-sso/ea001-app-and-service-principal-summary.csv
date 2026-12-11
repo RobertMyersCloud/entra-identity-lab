@@ -1,0 +1,2 @@
+"AppDisplayName","ApplicationObjectId","ApplicationClientId","ServicePrincipalObjectId","AppRoleAssignmentRequired","SignInAudience","RedirectUri","AppCreateResult","ServicePrincipalResult","ClientSecretCreated","AdminConsentGranted"
+"EA001 - Identity Lab Portal","13319827-592d-0bd6-ed5b-466e04f51b0c","e20ddd14-1751-5dbc-1b0c-a4fcd608a6b0","a5036175-a70c-eada-98e4-0d42e6a17383","True","AzureADMyOrg","https://localhost:8443/signin-oidc","Created","Created","No","No"

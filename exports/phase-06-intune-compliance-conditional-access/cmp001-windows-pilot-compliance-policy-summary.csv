@@ -1,0 +1,2 @@
+"DisplayName","Id","ODataType","Description","PasswordRequired","PasswordRequiredToUnlockFromIdle","PasswordMinutesOfInactivityBeforeLock","StorageRequireEncryption","CreateResult"
+"CMP001 - Windows Pilot Compliance - Password Required","4220f546-bb23-f235-fc93-c83cbd6c034b","#microsoft.graph.windows10CompliancePolicy","Pilot Windows compliance policy assigned only to GRP-Intune-Pilot-Devices. Created for Phase 06 lab validation.","True","True","15","False","Created"
