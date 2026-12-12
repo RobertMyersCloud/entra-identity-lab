@@ -4,7 +4,7 @@ A Microsoft 365 Business Premium tenant with Entra ID P2 that I built and ran: u
 
 The tenant was a trial and has expired. Everything in this repository comes from exports and screenshots taken while it was running.
 
-**Companion repo:** [entra-access-governance](https://github.com/RobertMyersCloud/entra-access-governance) carries through the flows this lab only configured: an access review to a recorded decision, a PIM activation that went to approval, and a full joiner-mover-leaver run.
+**Companion repo:** [entra-access-governance](https://github.com/RobertMyersCloud/entra-access-governance) carries through the flows this lab only configured: an access review to a recorded decision, a PIM activation that went to approval, and a joiner-mover-leaver run from hire to disable.
 
 ## Start here
 
