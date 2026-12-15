@@ -1,5 +1,12 @@
 # INV-03: The pilot laptop went noncompliant
 
+## Support case closeout (lab)
+
+- **Reported symptom:** The pilot laptop showed noncompliant after policy sync. No production user was blocked; compliance-based Conditional Access was not enforced.
+- **Diagnosis:** Device-level status was too broad, so I checked per-setting results. `PasswordMinimumCharacterSetCount` failed because CMP001 set it to `0`, outside the supported range of 1–4.
+- **Resolution and verification:** Changed only that value to `1`, synced the device, and confirmed the setting and overall device state both became compliant in exported results.
+- **Example user update:** “The compliance policy had an invalid value. I corrected it and the pilot laptop now reports compliant. Please sync and report if the status changes again.”
+
 ## Question
 
 I assigned compliance policy CMP001 (Windows, password required) to the pilot device group. After the next sync, the only enrolled device, DESKTOP-LAB01, reported **noncompliant**. If a compliance-based Conditional Access policy had been enforced, test.hr01 would have been blocked. Why did it fail?
